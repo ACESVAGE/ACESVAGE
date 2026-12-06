@@ -185,15 +185,15 @@ I'm venturing deep into the **Blue Team** side of the cyber landscape — focuse
 ### 🔍 What's Inside
 
 <details>
-<summary>🛡️ <b>python-security-toolkit</b> — 30-script Python security suite (8/30 deployed)</summary>
+<summary>🛡️ <b>python-security-toolkit</b> — 30-script Python security suite (9/30 deployed)</summary>
 <br/>
 
-A structured **30-script toolkit** covering the full security lifecycle. Currently **8 scripts deployed** with the recon phase complete and network scanning underway:
+A structured **30-script toolkit** covering the full security lifecycle. Currently **9 scripts deployed** with the recon phase complete and network scanning nearly complete:
 
 | Module | Scripts | What It Does |
 |--------|---------|-------------|
 | `recon/` | `whois_lookup.py`, `dns_resolver.py`, `subdomain_enum.py`, `web_recon.py`, `email_harvester.py` | OSINT, domain intel, subdomain brute-forcing, web tech fingerprinting |
-| `scanning/` | `host_discovery.py`, `port_scanner.py` | Ping sweeps, ARP scanning, TCP Connect/SYN port scanning & service detection |
+| `scanning/` | `host_discovery.py`, `port_scanner.py`, `banner_grabber.py`, `network_mapper.py` | Ping sweeps, ARP scanning, TCP/SYN port scanning, banner grabbing, OS detection & topology mapping |
 | `hardening/` | 🔄 *Coming soon* | Password auditing, SSH config checks, SSL validation |
 | `log-analysis/` | 🔄 *Coming soon* | Brute-force detection, intrusion pattern matching, file integrity |
 | `crypto/` | 🔄 *Coming soon* | Hash cracking, cipher tools, steganography |
@@ -220,14 +220,14 @@ A low-level **20-program C suite** exploring OS internals, malware detection, an
 </details>
 
 <details>
-<summary>🐧 <b>linux-admin-scripts</b> — 30-script Bash sysadmin & security suite (5/30 deployed)</summary>
+<summary>🐧 <b>linux-admin-scripts</b> — 30-script Bash sysadmin & security suite (6/30 deployed)</summary>
 <br/>
 
-A structured **30-script Bash suite** covering Linux administration and cybersecurity automation. Currently **5 scripts deployed** in Phase 1 (Foundation):
+A structured **30-script Bash suite** covering Linux administration and cybersecurity automation. Currently **6 scripts deployed** in Phase 1 (Foundation):
 
 | Phase | Module | Scripts | What It Does |
 |---|---|---|---|
-| `Phase 1` | `admin/` | `user_management.sh`, `disk_management.sh`, `network_management.sh`, `backup_restore.sh` | Interactive user/group administration, storage diagnostics & quotas, network diagnostics & firewall rules, tar/rsync incremental backups |
+| `Phase 1` | `admin/` | `user_management.sh`, `disk_management.sh`, `network_management.sh`, `backup_restore.sh`, `system_monitor.sh`, `log_manager.sh` | Interactive user/group admin, storage & quotas, network diagnostics, tar/rsync backups, live system monitor & log management |
 | `Phase 2` | `cybersecurity/scanning` & `recon` | 🔄 *Coming soon* (`host_discovery.sh`, `port_scanner.sh`, `subdomain_enum.sh`, etc.) | Ping sweeps, port scanning, OSINT domain reconnaissance, system hardening |
 | `Phase 3` | `cybersecurity/log-analysis` | 🔄 *Coming soon* (`failed_login_detector.sh`, `intrusion_detector.sh`, etc.) | Failed login & brute-force detection, file integrity checking, network traffic monitoring |
 | `Phase 4` | `cybersecurity/ctf` | 🔄 *Coming soon* (`web_recon.sh`, `hash_cracker_helper.sh`, etc.) | Web directory busting, password hash cracking assistance, CTF utilities |
@@ -296,9 +296,9 @@ nmap --script vuln --script-args=unsafe=1 -sV <target>
 
 ```
 🔄 Currently Building:
-├── 🐍 Python Toolkit: Network scanning (host_discovery ✅, port_scanner ✅, banner_grabber ⏳)
+├── 🐍 Python Toolkit: Network scanning (host_discovery ✅, port_scanner ✅, banner_grabber ✅, network_mapper ✅, vuln_scanner ⏳)
 ├── ⚙️ C Threat Hunter: Static analysis (pe_header_parser ✅, elf_header_parser ⏳)
-├── 🐧 Linux Admin Suite: Core sysadmin (user_mgmt ✅, disk_mgmt ✅, net_mgmt ✅, backup ✅, monitor ⏳)
+├── 🐧 Linux Admin Suite: Core sysadmin (user_mgmt ✅, disk_mgmt ✅, net_mgmt ✅, backup ✅, monitor ✅, log_mgr ✅, service_mgr ⏳)
 └── 🔐 Hardening & Memory analysis: SSH auditor, SSL validator & RWX detection
 
 🎯 On the Horizon:
