@@ -178,7 +178,6 @@ I'm venturing deep into the **Blue Team** side of the cyber landscape — focuse
 [![python-security-toolkit](https://github-readme-stats.vercel.app/api/pin/?username=ACESVAGE&repo=python-security-toolkit&theme=github_dark&bg_color=0d1117&border_color=00bfff&icon_color=00bfff&title_color=00bfff)](https://github.com/ACESVAGE/python-security-toolkit)
 [![c-threat-hunter](https://github-readme-stats.vercel.app/api/pin/?username=ACESVAGE&repo=c-threat-hunter&theme=github_dark&bg_color=0d1117&border_color=00bfff&icon_color=00bfff&title_color=00bfff)](https://github.com/ACESVAGE/c-threat-hunter)
 [![linux-admin-scripts](https://github-readme-stats.vercel.app/api/pin/?username=ACESVAGE&repo=linux-admin-scripts&theme=github_dark&bg_color=0d1117&border_color=00bfff&icon_color=00bfff&title_color=00bfff)](https://github.com/ACESVAGE/linux-admin-scripts)
-[![ledgr_fixed](https://github-readme-stats.vercel.app/api/pin/?username=ACESVAGE&repo=ledgr_fixed&theme=github_dark&bg_color=0d1117&border_color=00bfff&icon_color=00bfff&title_color=00bfff)](https://github.com/ACESVAGE/ledgr_fixed)
 
 </div>
 
@@ -234,19 +233,6 @@ A structured **30-script Bash suite** covering Linux administration and cybersec
 
 - Tested across **Ubuntu, Debian, Fedora, CentOS, RHEL, and Arch**
 - Robust error handling (`set -euo pipefail`), root privilege verification, and ANSI colorized outputs
-
-</details>
-
-<details>
-<summary>💰 <b>ledgr_fixed</b> — Full-stack Finance Management Web App</summary>
-<br/>
-
-A complete **Node.js/Express** web application for retail store finance management:
-
-- 📊 Dashboard with analytics, payroll, billing, and tax modules
-- 🔐 Authentication system with middleware-based access control
-- 🐘 PostgreSQL database with Docker containerization
-- 📱 Responsive UI with EJS templating
 
 </details>
 
