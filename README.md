@@ -1,6 +1,6 @@
 <!-- HEADER BANNER — Animated waving gradient -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00264d,100:00bfff&height=220&section=header&text=ACESVAGE&fontSize=70&fontColor=00bfff&fontAlignY=35&desc=🛡️%20Blue%20Team%20Operator%20|%20Defender%20of%20Digital%20Frontiers&descSize=18&descAlignY=55&descAlign=50&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00264d,100:00bfff&height=220&section=header&text=BROOKLYN&fontSize=70&fontColor=00bfff&fontAlignY=35&desc=🛡️%20Blue%20Team%20Operator%20|%20Defender%20of%20Digital%20Frontiers&descSize=18&descAlignY=55&descAlign=50&animation=fadeIn" width="100%"/>
 </div>
 
 <!-- TYPING SVG — Animated rotating text -->
