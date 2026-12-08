@@ -154,17 +154,6 @@ I'm venturing deep into the **Blue Team** side of the cyber landscape — focuse
 <!-- ═══════════════════ ANIMATED DIVIDER ═══════════════════ -->
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
 
-## 🏆 GitHub Trophies
-
-| Trophy | Rank earned | Milestone |
-| --- | --- | --- |
-| 🏆 Middle Repo Creator | B | Published at least 10 repositories |
-| 🏆 First Friend | C | Reached my first follower |
-| 🏆 First Star | C | Earned my first repository star |
-
-<!-- ═══════════════════ ANIMATED DIVIDER ═══════════════════ -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
-
 ## 🗡️ Featured Repositories — The Arsenal
 
 <div align="center">
