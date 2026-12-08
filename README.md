@@ -455,6 +455,14 @@ The progression I'm working through is deliberate — Pre-Security builds the ne
 
 [View contribution history](https://github.com/ACESVAGE#js-contribution-activity)
 
+## 🏆 GitHub Trophies
+
+| Trophy | Rank earned | Milestone |
+| --- | --- | --- |
+| Middle Repo Creator | B | Published 10 repositories |
+| First Friend | C | Reached my first follower |
+| First Star | C | Earned my first repository star |
+
 <!-- ═══════════════════ ANIMATED DIVIDER ═══════════════════ -->
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
 
