@@ -156,17 +156,11 @@ I'm venturing deep into the **Blue Team** side of the cyber landscape — focuse
 
 ## 🏆 GitHub Trophies
 
-<div align="center">
-  <!-- 
-    NOTE: The upstream demo service (github-profile-trophy.vercel.app) has been paused by Vercel (HTTP 402 Payment Required).
-    To restore trophies, deploy your own instance for free from https://github.com/ryo-ma/github-profile-trophy and update the endpoint URL.
-  -->
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://img.shields.io/badge/Trophies-Self--Host%20Instance%20Ready-00bfff?style=for-the-badge&logo=github&labelColor=0d1117" alt="GitHub Trophies Status"/>
-  </a>
-  <br/><br/>
-  <sub><i>🏆 Showcase temporarily paused while upstream Vercel deployment is offline. Check live activity and streaks below!</i></sub>
-</div>
+| Trophy | Rank earned | Milestone |
+| --- | --- | --- |
+| 🏆 Middle Repo Creator | B | Published at least 10 repositories |
+| 🏆 First Friend | C | Reached my first follower |
+| 🏆 First Star | C | Earned my first repository star |
 
 <!-- ═══════════════════ ANIMATED DIVIDER ═══════════════════ -->
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
