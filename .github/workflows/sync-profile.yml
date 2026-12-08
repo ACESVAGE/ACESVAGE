@@ -29,12 +29,20 @@ jobs:
         run: |
           python scripts/sync_profile.py
 
+      - name: Generate GitHub stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&theme=github_dark&hide_rank=true&show_icons=false
+          path: assets/github-stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Commit and Push if updated
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet README.md; then
-            git add README.md
+          if ! git diff --quiet -- README.md assets/github-stats.svg; then
+            git add README.md assets/github-stats.svg
             git commit -m "chore(sync): autonomously update profile README with latest repo status [skip ci]"
             git push
           else

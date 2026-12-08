@@ -451,22 +451,9 @@ The progression I'm working through is deliberate — Pre-Security builds the ne
 
 ## 📊 GitHub Stats
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ACESVAGE&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&bg_color=0d1117&border_color=00bfff&icon_color=00bfff&title_color=00bfff&text_color=c9d1d9&ring_color=00bfff&hide_border=false" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ACESVAGE&layout=compact&theme=github_dark&bg_color=0d1117&border_color=00bfff&title_color=00bfff&text_color=c9d1d9&hide_border=false&langs_count=8" height="180" />
-</div>
+![GitHub activity summary for ACESVAGE](assets/github-stats.svg)
 
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ACESVAGE&theme=github-dark-blue&background=0d1117&border=00bfff&stroke=00bfff&ring=00bfff&fire=ff6600&currStreakLabel=00bfff&sideLabels=00bfff&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=555555" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ACESVAGE&theme=github-dark&bg_color=0d1117&color=00bfff&line=00bfff&point=ff6600&area=true&area_color=00264d&hide_border=true" width="95%" />
-</div>
+[View contribution history](https://github.com/ACESVAGE#js-contribution-activity)
 
 <!-- ═══════════════════ ANIMATED DIVIDER ═══════════════════ -->
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
