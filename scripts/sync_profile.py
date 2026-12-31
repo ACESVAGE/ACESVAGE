@@ -208,25 +208,7 @@ A structured **30-script Bash suite** covering Linux administration and cybersec
     if re.search(trophy_pattern, content):
         content = re.sub(trophy_pattern, trophy_clean, content)
 
-    # Update Roadmap section
-    roadmap_block = """## 🗺️ The Roadmap — What's Next
-
-```
-🔄 Currently Building:
-├── 🐍 Python Toolkit: Network scanning (host_discovery ✅, port_scanner ✅, banner_grabber ✅, network_mapper ✅, vuln_scanner ⏳)
-├── ⚙️ C Threat Hunter: Static analysis (pe_header_parser ✅, elf_header_parser ⏳)
-├── 🐧 Linux Admin Suite: Core sysadmin (user_mgmt ✅, disk_mgmt ✅, net_mgmt ✅, backup ✅, monitor ✅, log_mgr ✅, service_mgr ⏳)
-└── 🔐 Hardening & Memory analysis: SSH auditor, SSL validator & RWX detection
-
-🎯 On the Horizon:
-├── 🏴 CTF challenge scripts & writeups
-├── 📡 SIEM integration & log correlation
-├── 🕵️ Full incident response automation
-└── 🧪 Malware analysis sandbox tooling
-```"""
-    roadmap_pattern = r"(?s)## 🗺️ The Roadmap — What's Next\s*```.*?```"
-    if re.search(roadmap_pattern, content):
-        content = re.sub(roadmap_pattern, roadmap_block, content)
+    # Roadmap section is maintained directly as a compact Markdown table in README.md
 
     if content != original:
         readme_path.write_text(content, encoding="utf-8")

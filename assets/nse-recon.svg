@@ -1,13 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 240" width="340" height="240" role="img" aria-label="Nmap NSE Recon Output">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 226" width="360" height="226" role="img" aria-label="Nmap NSE Recon Output">
   <defs>
     <style>
-      .bg { fill: #0d1117; stroke: #1f2937; stroke-width: 1.5; }
+      .bg { fill: #0d1117; stroke: #21262d; stroke-width: 1.25; }
       .bar { fill: #161b22; }
-      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace; font-size: 11.5px; }
-      .title { fill: #8b949e; font-size: 11px; font-weight: 600; }
-      .cyan { fill: #00bfff; font-weight: 700; }
-      .ok { fill: #00ff88; }
-      .warn { fill: #ffbd2e; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; }
+      .title { fill: #8b949e; font-size: 10.5px; font-weight: 600; }
+      .hdr { fill: #6e7681; font-size: 10px; font-weight: 600; letter-spacing: 0.6px; }
+      .accent { fill: #58a6ff; font-weight: 600; }
+      .ok { fill: #3fb950; }
+      .warn { fill: #d29922; }
       .muted { fill: #8b949e; }
       .txt { fill: #e6edf3; }
       @keyframes pulse {
@@ -18,28 +19,47 @@
     </style>
   </defs>
 
-  <rect class="bg" x="1" y="1" width="338" height="238" rx="10" />
-  <path class="bar" d="M 1 11 Q 1 1 11 1 L 329 1 Q 339 1 339 11 L 339 32 L 1 32 Z" />
-  <line x1="1" y1="32" x2="339" y2="32" stroke="#1f2937" stroke-width="1" />
+  <rect class="bg" x="1" y="1" width="358" height="224" rx="10" />
+  <path class="bar" d="M 1 11 Q 1 1 11 1 L 349 1 Q 359 1 359 11 L 359 32 L 1 32 Z" />
+  <line x1="1" y1="32" x2="359" y2="32" stroke="#21262d" stroke-width="1" />
 
-  <circle cx="18" cy="16" r="5" fill="#ff5f56" />
-  <circle cx="36" cy="16" r="5" fill="#ffbd2e" />
-  <circle cx="54" cy="16" r="5" fill="#27c93f" />
-  <text class="mono title" x="88" y="20">nmap --script=default,vuln</text>
+  <circle cx="18" cy="16" r="4.5" fill="#ff5f56" />
+  <circle cx="34" cy="16" r="4.5" fill="#ffbd2e" />
+  <circle cx="50" cy="16" r="4.5" fill="#27c93f" />
+  <text class="mono title" x="180" y="20" text-anchor="middle">nmap --script=default,vuln</text>
+  <circle class="live" cx="340" cy="16" r="3.5" fill="#3fb950" />
 
-  <!-- Live indicator -->
-  <circle class="live" cx="318" cy="16" r="4" fill="#00ff88" />
+  <!-- Column headers -->
+  <text class="mono hdr" x="18" y="54">PORT</text>
+  <text class="mono hdr" x="92" y="54">STATE</text>
+  <text class="mono hdr" x="148" y="54">SERVICE</text>
+  <text class="mono hdr" x="216" y="54">NSE</text>
+  <line x1="18" y1="62" x2="342" y2="62" stroke="#21262d" stroke-width="1" />
 
-  <!-- Output -->
-  <text class="mono muted" x="16" y="54">PORT      STATE  SERVICE    NSE</text>
-  <line x1="16" y1="62" x2="324" y2="62" stroke="#21262d" stroke-width="1" />
+  <!-- Aligned rows -->
+  <g class="mono">
+    <text x="18" y="84" class="accent">22/tcp</text>
+    <text x="92" y="84" class="ok">open</text>
+    <text x="148" y="84" class="txt">ssh</text>
+    <text x="216" y="84" class="muted">ssh-hostkey</text>
 
-  <text class="mono" x="16" y="82"><tspan class="cyan">22/tcp</tspan><tspan class="ok">    open   </tspan><tspan class="txt">ssh        </tspan><tspan class="muted">ssh-hostkey</tspan></text>
-  <text class="mono" x="16" y="104"><tspan class="cyan">80/tcp</tspan><tspan class="ok">    open   </tspan><tspan class="txt">http       </tspan><tspan class="muted">http-headers</tspan></text>
-  <text class="mono" x="16" y="126"><tspan class="cyan">443/tcp</tspan><tspan class="ok">   open   </tspan><tspan class="txt">https      </tspan><tspan class="muted">ssl-enum-ciphers</tspan></text>
-  <text class="mono" x="16" y="148"><tspan class="cyan">3306/tcp</tspan><tspan class="warn">  filt   </tspan><tspan class="txt">mysql      </tspan><tspan class="muted">acl-enforced</tspan></text>
+    <text x="18" y="106" class="accent">80/tcp</text>
+    <text x="92" y="106" class="ok">open</text>
+    <text x="148" y="106" class="txt">http</text>
+    <text x="216" y="106" class="muted">http-headers</text>
 
-  <line x1="16" y1="166" x2="324" y2="166" stroke="#21262d" stroke-width="1" />
-  <text class="mono" x="16" y="188"><tspan class="cyan">|_</tspan><tspan class="muted"> http-title: </tspan><tspan class="txt">Internal SOC Portal</tspan></text>
-  <text class="mono" x="16" y="210"><tspan class="ok">Nmap done:</tspan><tspan class="muted"> 1 IP scanned · </tspan><tspan class="cyan">0 critical CVEs</tspan></text>
+    <text x="18" y="128" class="accent">443/tcp</text>
+    <text x="92" y="128" class="ok">open</text>
+    <text x="148" y="128" class="txt">https</text>
+    <text x="216" y="128" class="muted">ssl-enum-ciphers</text>
+
+    <text x="18" y="150" class="accent">3306/tcp</text>
+    <text x="92" y="150" class="warn">filt</text>
+    <text x="148" y="150" class="txt">mysql</text>
+    <text x="216" y="150" class="muted">acl-enforced</text>
+  </g>
+
+  <line x1="18" y1="168" x2="342" y2="168" stroke="#21262d" stroke-width="1" />
+  <text class="mono" x="18" y="188"><tspan class="accent">|_</tspan><tspan class="muted"> http-title: </tspan><tspan class="txt">Internal SOC Portal</tspan></text>
+  <text class="mono" x="18" y="208"><tspan class="ok">Nmap done:</tspan><tspan class="muted"> 1 IP scanned · </tspan><tspan class="accent">0 critical CVEs</tspan></text>
 </svg>

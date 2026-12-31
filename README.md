@@ -32,7 +32,7 @@
 <tr>
 <td width="55%" valign="middle">
 
-## 🧬 `whoami`
+## `whoami`
 
 ```python
 profile = {
@@ -61,110 +61,55 @@ profile = {
 
 ---
 
-## 🛡️ The Blue Team Arsenal
+## Focus & Toolkit
 
-> *"The attacker only has to be right once. The defender has to be right every time."*
+I'm building toward a **Blue Team / SOC Analyst** role with a focus on **threat detection, network defense, log analysis, and Linux administration**. I prioritize understanding how tools work under the hood over running black-box scripts.
 
-I'm venturing deep into the **Blue Team** side of the cyber landscape — focused on **detection, defense, and response**. Every tool I build, every script I write, and every packet I capture brings me closer to seeing what threat actors don't want me to see.
+**Security & Analysis**
 
-<div align="center">
+![Nmap & NSE](https://img.shields.io/badge/Nmap_%26_NSE-161b22?style=flat-square&logo=nmap&logoColor=58a6ff)
+![Wireshark](https://img.shields.io/badge/Wireshark-161b22?style=flat-square&logo=wireshark&logoColor=58a6ff)
+![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-161b22?style=flat-square&logo=owasp&logoColor=58a6ff)
+![Nikto](https://img.shields.io/badge/Nikto-161b22?style=flat-square&logo=hackthebox&logoColor=58a6ff)
+![Hydra](https://img.shields.io/badge/Hydra-161b22?style=flat-square&logo=gnu-bash&logoColor=58a6ff)
 
-### 🔧 Tools in My Toolkit
+**Labs & Environment**
 
-<table>
-<tr>
-<td align="center" width="140">
-<img src="https://img.shields.io/badge/-Nmap-4682B4?style=flat-square&logo=nmap&logoColor=white" /><br/>
-<sub><b>Nmap & NSE</b></sub><br/>
-<sub>Scripting Engine</sub>
-</td>
-<td align="center" width="140">
-<img src="https://img.shields.io/badge/-Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" /><br/>
-<sub><b>Wireshark</b></sub><br/>
-<sub>Packet Analysis</sub>
-</td>
-<td align="center" width="140">
-<img src="https://img.shields.io/badge/-Nikto-333333?style=flat-square&logo=hackthebox&logoColor=white" /><br/>
-<sub><b>Nikto</b></sub><br/>
-<sub>Web Vuln Scanning</sub>
-</td>
-<td align="center" width="140">
-<img src="https://img.shields.io/badge/-Hydra-cc0000?style=flat-square&logo=gnu-bash&logoColor=white" /><br/>
-<sub><b>Hydra</b></sub><br/>
-<sub>Brute Force Audit</sub>
-</td>
-<td align="center" width="140">
-<img src="https://img.shields.io/badge/-OWASP_ZAP-00549e?style=flat-square&logo=owasp&logoColor=white" /><br/>
-<sub><b>OWASP ZAP</b></sub><br/>
-<sub>Web App Testing</sub>
-</td>
-</tr>
-<tr>
-<td align="center" width="140">
-<img src="https://img.shields.io/badge/-Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" /><br/>
-<sub><b>Kali Linux</b></sub><br/>
-<sub>Attack/Defense Lab</sub>
-</td>
-<td align="center" width="140">
-<img src="https://img.shields.io/badge/-Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white" /><br/>
-<sub><b>Packet Tracer</b></sub><br/>
-<sub>Network Simulation</sub>
-</td>
-<td align="center" width="140">
-<img src="https://img.shields.io/badge/-VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white" /><br/>
-<sub><b>VirtualBox</b></sub><br/>
-<sub>Lab Environments</sub>
-</td>
-<td align="center" width="140">
-<img src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" /><br/>
-<sub><b>Git</b></sub><br/>
-<sub>Version Control</sub>
-</td>
-<td align="center" width="140">
-<img src="https://img.shields.io/badge/-VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" /><br/>
-<sub><b>VS Code</b></sub><br/>
-<sub>Dev Environment</sub>
-</td>
-</tr>
-</table>
-
-</div>
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-161b22?style=flat-square&logo=kalilinux&logoColor=58a6ff)
+![Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-161b22?style=flat-square&logo=cisco&logoColor=58a6ff)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-161b22?style=flat-square&logo=virtualbox&logoColor=58a6ff)
+![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=58a6ff)
+![VS Code](https://img.shields.io/badge/VS_Code-161b22?style=flat-square&logo=visualstudiocode&logoColor=58a6ff)
 
 ---
 
-## ⚔️ Languages & Technologies
+## Languages & Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,bash,js,nodejs,docker,linux,java&theme=dark&perline=8" />
+  <img src="https://skillicons.dev/icons?i=python,c,bash,js,nodejs,docker,linux,java&theme=dark&perline=8" alt="Languages and technologies" />
 </div>
 
 <br/>
 
-<div align="center">
-
-| Language | What I Use It For |
-|:---:|:---|
-| 🐍 **Python** | Security automation, recon tools, network scanning, log analysis |
-| ⚙️ **C** | Low-level threat hunting, PE/ELF binary parsing, memory analysis |
-| 🐚 **Bash** | Linux admin scripts, system hardening, network diagnostics |
-| 🌐 **JavaScript / Node.js** | Full-stack web apps, backend APIs, security dashboards |
-| ☕ **Java** | Advanced programming, Android development (Kotlin/Java) |
-
-</div>
+| Language | Primary Use |
+|:---|:---|
+| **Python** | Security automation, recon tools, network scanning, log analysis |
+| **Bash** | Linux administration, system hardening, network diagnostics |
+| **C** | Binary parsing, static analysis, and OS internals (`c-threat-hunter`) |
+| **JavaScript / Node.js** | Web apps, backend APIs, security dashboards |
+| **Java** | Object-oriented programming and Android development |
 
 ---
 
-## 🗡️ Featured Repositories — The Arsenal
+## Featured Projects
 
 <div align="center">
 
-[![python-security-toolkit](https://github-readme-stats.vercel.app/api/pin/?username=ACESVAGE&repo=python-security-toolkit&theme=github_dark&bg_color=0d1117&border_color=00bfff&icon_color=00bfff&title_color=00bfff)](https://github.com/ACESVAGE/python-security-toolkit)
-[![c-threat-hunter](https://github-readme-stats.vercel.app/api/pin/?username=ACESVAGE&repo=c-threat-hunter&theme=github_dark&bg_color=0d1117&border_color=00bfff&icon_color=00bfff&title_color=00bfff)](https://github.com/ACESVAGE/c-threat-hunter)
-[![linux-admin-scripts](https://github-readme-stats.vercel.app/api/pin/?username=ACESVAGE&repo=linux-admin-scripts&theme=github_dark&bg_color=0d1117&border_color=00bfff&icon_color=00bfff&title_color=00bfff)](https://github.com/ACESVAGE/linux-admin-scripts)
+[![python-security-toolkit](https://github-readme-stats.vercel.app/api/pin/?username=ACESVAGE&repo=python-security-toolkit&theme=github_dark&bg_color=0d1117&border_color=21262d&icon_color=58a6ff&title_color=58a6ff&text_color=c9d1d9)](https://github.com/ACESVAGE/python-security-toolkit)
+[![c-threat-hunter](https://github-readme-stats.vercel.app/api/pin/?username=ACESVAGE&repo=c-threat-hunter&theme=github_dark&bg_color=0d1117&border_color=21262d&icon_color=58a6ff&title_color=58a6ff&text_color=c9d1d9)](https://github.com/ACESVAGE/c-threat-hunter)
+[![linux-admin-scripts](https://github-readme-stats.vercel.app/api/pin/?username=ACESVAGE&repo=linux-admin-scripts&theme=github_dark&bg_color=0d1117&border_color=21262d&icon_color=58a6ff&title_color=58a6ff&text_color=c9d1d9)](https://github.com/ACESVAGE/linux-admin-scripts)
 
 </div>
-
-### 🔍 What's Inside
 
 <details>
 <summary>🛡️ <b>python-security-toolkit</b> — 30-script Python security suite (9/30 deployed)</summary>
@@ -219,248 +164,130 @@ A structured **30-script Bash suite** covering Linux administration and cybersec
 
 </details>
 
----
+<br/>
 
-## 🧠 Nmap Scripting Engine (NSE) — A Key Weapon
+<details>
+<summary><b>Example Network Enumeration Workflow (Nmap NSE)</b></summary>
+<br/>
 
 <table>
 <tr>
-<td width="58%" valign="middle">
+<td width="56%" valign="middle">
 
 ```bash
-# 🔍 My go-to NSE recon workflow
+# Service discovery & default NSE checks
 nmap -sV --script=default,vuln,banner <target>
 
-# 🕸️ Web enumeration
+# Web enumeration
 nmap --script http-enum,http-title,http-headers -p 80,443 <target>
 
-# 🔐 Brute-force audit
+# Credential audit (authorized scope only)
 nmap --script ssh-brute,ftp-brute \
   --script-args userdb=users.txt,passdb=pass.txt <target>
-
-# 🛡️ Vulnerability assessment
-nmap --script vuln --script-args=unsafe=1 -sV <target>
 ```
 
 </td>
-<td width="42%" align="center" valign="middle">
+<td width="44%" align="center" valign="middle">
 
-<img src="./assets/nse-recon.svg" width="310" alt="Nmap NSE Recon Output"/>
+<img src="./assets/nse-recon.svg" width="320" alt="Nmap NSE Recon Output"/>
 <br/><br/>
 <img src="./assets/network-scan.svg" width="310" alt="Network Recon Telemetry"/>
-<br/>
-<sub><i>Authorized reconnaissance &amp; service enumeration</i></sub>
 
 </td>
 </tr>
 </table>
 
-> I leverage NSE scripts heavily alongside my **custom Python recon tools** to build comprehensive target profiles during authorized assessments.
+<sub>Used alongside custom Python recon scripts during authorized lab assessments.</sub>
+
+</details>
 
 ---
 
-## 🗺️ The Roadmap — What's Next
+## Roadmap
 
-```
-🔄 Currently Building:
-├── 🐍 Python Toolkit: Network scanning (host_discovery ✅, port_scanner ✅, banner_grabber ✅, network_mapper ✅, vuln_scanner ⏳)
-├── ⚙️ C Threat Hunter: Static analysis (pe_header_parser ✅, elf_header_parser ⏳)
-├── 🐧 Linux Admin Suite: Core sysadmin (user_mgmt ✅, disk_mgmt ✅, net_mgmt ✅, backup ✅, monitor ✅, log_mgr ✅, service_mgr ⏳)
-└── 🔐 Hardening & Memory analysis: SSH auditor, SSL validator & RWX detection
-
-🎯 On the Horizon:
-├── 🏴 CTF challenge scripts & writeups
-├── 📡 SIEM integration & log correlation
-├── 🕵️ Full incident response automation
-└── 🧪 Malware analysis sandbox tooling
-```
+| Currently Building | On the Horizon |
+|:---|:---|
+| **Python Toolkit** — finishing network scanning (`vuln_scanner.py`) | **SIEM Integration** — log correlation & alert triage labs |
+| **Linux Admin Suite** — adding `service_manager.sh` & hardening scripts | **Incident Response** — automated triage playbooks |
+| **Hardening Audits** — SSH configuration & SSL/TLS validation | **CTF Writeups** — structured lab notes & walkthroughs |
+| **C Threat Hunter** — next static analysis module (`elf_header_parser.c`) | **Certifications** — CompTIA Security+ & Cisco CyberOps Associate |
 
 ---
 
-## 🎓 Certifications — The Foundation Path
+## Certifications & Training
 
-<div align="center">
-
-> *"Getting the fundamentals right isn't optional — it's the bedrock everything else is built on."*
-
-</div>
-
-Every certification and learning path here was a **deliberate milestone — not a checkbox**. These credentials were chosen to build the mental model before the muscle memory — covering cybersecurity theory, industrial threat environments, enterprise Linux, and hands-on lab-driven practice. Each one connects directly to the Blue Team work I'm building toward.
-
-<br/>
-
-```
-🛡️  CERTIFICATION PATH — FOUNDATION PHASE
-══════════════════════════════════════════════════════════════════════════
-
-  ◉ [ START ] Zero → Security Mindset
-  │
-  │
-  ├──▶  🔵  Cybersecurity Fundamentals · IBM SkillsBuild ........... ✅ VERIFIED
-  │         "IBM forced me to think about the why before the how.
-  │          CIA triad, risk frameworks, attack anatomy — the
-  │          starting gun. Without this, you're just running
-  │          commands you don't understand."
-  │         [ CIA Triad ] [ Threat Intel ] [ Risk Mgmt ] [ IAM ] [ Cryptography ]
-  │
-  ├──▶  🟡  Industrial Cybersecurity Essentials · Cisco ............. ✅ VERIFIED
-  │         "OT/ICS is one of the most underestimated attack
-  │          surfaces. Where availability beats confidentiality.
-  │          Where a compromise means a power grid going dark —
-  │          not just a data breach."
-  │         [ ICS/SCADA ] [ Purdue Model ] [ OT Protocols ] [ IT-OT Boundary ]
-  │
-  ├──▶  🔴  Red Hat System Administration I (RH124) · Red Hat ....... ✅ VERIFIED
-  │         "You can't secure what you can't administer. RH124
-  │          is how you go from Linux user to Linux operator.
-  │          This powers my entire linux-admin-scripts toolkit."
-  │         [ RHEL ] [ systemd ] [ LVM ] [ SELinux ] [ firewalld ] [ SSH ]
-  │
-  ├──▶  🟢  TryHackMe — Cybersecurity Learning Path ................. 🔄 IN PROGRESS
-  │         Hands-on, lab-driven training covering attack techniques,
-  │         detection methods, and real Blue Team operations.
-  │         Progress updates posted as each module is completed.
-  │         │
-  │         ├── Pre-Security .................................... ✅ COMPLETED
-  │         ├── Cybersecurity 101 ............................... 🔄 IN PROGRESS
-  │         └── SOC Level 1 .................................... ⏳ UP NEXT
-  │
-  └──▶  ◎  CompTIA Security+  ·  Cisco CyberOps Associate ....... 🎯 On the Horizon
-
-══════════════════════════════════════════════════════════════════════════
-```
-
-<br/>
-
----
-
-<div align="center">
-
-### 🏅 Verified Credentials
+### Verified Credentials
 
 | Certification | Issuer | Verify |
 |:---|:---|:---:|
-| 🔵 Cybersecurity Fundamentals | IBM SkillsBuild | [🏅 Credly](https://www.credly.com/badges/4c332087-d42d-4f99-9b9a-3e8b0b377d4d/public_url) |
-| 🟡 Industrial Cybersecurity Essentials | Cisco | [🏅 Credly](https://www.credly.com/badges/e86c445a-2f7d-4e4f-b007-7d5d61b9aa86/public_url) |
-| 🔴 Red Hat System Administration I — RH124 Ver.10 | Red Hat | [🏅 Credly](https://www.credly.com/badges/b0a066bf-3398-4229-bfb9-ab5c10852f00/public_url) |
-| 🟢 Pre-Security Learning Path | TryHackMe | [🏅 TryHackMe](https://tryhackme.com/p/brooklynkidiga) |
+| **Cybersecurity Fundamentals** | IBM SkillsBuild | [Credly](https://www.credly.com/badges/4c332087-d42d-4f99-9b9a-3e8b0b377d4d/public_url) |
+| **Industrial Cybersecurity Essentials** | Cisco | [Credly](https://www.credly.com/badges/e86c445a-2f7d-4e4f-b007-7d5d61b9aa86/public_url) |
+| **Red Hat System Administration I (RH124 Ver. 10)** | Red Hat | [Credly](https://www.credly.com/badges/b0a066bf-3398-4229-bfb9-ab5c10852f00/public_url) |
+| **Pre-Security Learning Path** | TryHackMe | [TryHackMe](https://tryhackme.com/p/brooklynkidiga) |
 
-</div>
+### Active Learning Path
 
----
-
-### 🟢 Currently Pursuing — TryHackMe Cybersecurity Learning Path
-
-<table>
-<tr>
-<td width="58%">
-
-**📌 Platform:** TryHackMe &nbsp;|&nbsp; **🗓️ Status:** 🔄 Active
-
-**💬 Why TryHackMe:**
-
-Theory only takes you so far. TryHackMe bridges the gap between knowing concepts and actually applying them in realistic conditions. The platform's browser-based labs mean I'm not just reading about port scanning, log analysis, or threat detection — I'm doing it in live environments, against real targets, in structured scenarios that mirror actual SOC workflows.
-
-The progression I'm working through is deliberate — Pre-Security builds the networking and Linux fundamentals, Cybersecurity 101 locks in the core security concepts hands-on, and SOC Level 1 is where it all comes together: real threat detection, SIEM workflows, and alert triage in a simulated Security Operations Center.
-
-**🗺️ Path Progression:**
-
-| Module | Focus | Status |
+| Milestone | Focus | Status |
 |:---|:---|:---:|
-| Pre-Security | Networking, Linux, Windows & Web fundamentals | ✅ Completed |
-| Cybersecurity 101 | Core security concepts hands-on | 🔄 In Progress |
-| SOC Level 1 | Threat detection, SIEM, alert triage | ⏳ Up Next |
+| **TryHackMe — Pre-Security** | Networking, Linux, Windows & web fundamentals | ✅ Completed |
+| **TryHackMe — Cybersecurity 101** | Core security concepts in hands-on labs | 🔄 In Progress |
+| **TryHackMe — SOC Level 1** | Threat detection, SIEM workflows & alert triage | ⏳ Up Next |
+| **CompTIA Security+ / CyberOps Associate** | Industry-standard Blue Team & SOC validation | 🎯 Planned |
 
 <details>
-<summary>📦 <b>Pre-Security Path Breakdown (5/5 Modules Completed)</b></summary>
+<summary><b>Pre-Security Path Breakdown (5/5 Modules Completed)</b></summary>
 <br/>
 
 | Module | Core Concepts & Labs Covered | Status |
 |:---|:---|:---:|
-| 🌐 **Network Fundamentals** | Networking concepts, LANs, OSI model, Packets & Frames, Extending networks | ✅ Completed |
-| 🌍 **How the Web Works** | DNS in detail, HTTP/HTTPS in detail, Web server architectures | ✅ Completed |
-| 🐧 **Linux Fundamentals** | Linux navigation, directory hierarchy, user permissions, process & package management | ✅ Completed |
-| 🪟 **Windows Fundamentals** | Windows filesystem, Desktop/CLI navigation, Control Panel, Task Manager & Registry | ✅ Completed |
-| 🛡️ **Cyber Security Intro** | CIA triad, offensive vs. defensive security models, basic web vulnerabilities | ✅ Completed |
+| **Network Fundamentals** | Networking concepts, LANs, OSI model, Packets & Frames, Extending networks | ✅ Completed |
+| **How the Web Works** | DNS in detail, HTTP/HTTPS in detail, Web server architectures | ✅ Completed |
+| **Linux Fundamentals** | Linux navigation, directory hierarchy, user permissions, process & package management | ✅ Completed |
+| **Windows Fundamentals** | Windows filesystem, Desktop/CLI navigation, Control Panel, Task Manager & Registry | ✅ Completed |
+| **Cyber Security Intro** | CIA triad, offensive vs. defensive security models, basic web vulnerabilities | ✅ Completed |
 
 </details>
 
-</td>
-<td width="42%" align="center">
+<details>
+<summary><b>Why I chose these credentials</b></summary>
+<br/>
 
-<img src="https://img.shields.io/badge/TryHackMe-Cybersecurity_Learning_Path-212C42?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0d1117" />
+- **IBM Cybersecurity Fundamentals** — Built the foundational mental model: CIA triad, risk frameworks, IAM, and attack anatomy before jumping into tooling.
+- **Cisco Industrial Cybersecurity Essentials** — Covered OT/ICS environments, the Purdue Model, and why availability-first systems require different defensive tradeoffs.
+- **Red Hat System Administration I (RH124)** — You can't secure what you can't administer. Covers `systemd`, LVM, SELinux, `firewalld`, and SSH — directly backing `linux-admin-scripts`.
+- **TryHackMe Learning Path** — Bridges theory and practice through live browser-based labs mirroring real SOC workflows from networking up to alert triage.
 
-<br/><br/>
-
-<img src="https://img.shields.io/badge/PRE--SECURITY-COMPLETED-00ff88?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0d1117" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/CURRENT-CYBERSECURITY_101-00bfff?style=for-the-badge&labelColor=0d1117" />
-
-<br/><br/>
-
-<a href="https://tryhackme.com/p/brooklynkidiga">
-  <img src="https://img.shields.io/badge/🟢_View_THM_Profile-TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0d1117" />
-</a>
-
-<br/><br/>
-
-<sub><i>🎯 Profile updated as each<br/>module is completed</i></sub>
-
-</td>
-</tr>
-</table>
+</details>
 
 ---
 
-<div align="center">
-
-<sub><i>🎯 These are the foundations. More certifications actively being pursued as I advance deeper into the Blue Team landscape.</i></sub>
-
-<br/><br/>
-
-<a href="https://www.credly.com/users/brooklyn-kidiga">
-  <img src="https://img.shields.io/badge/View_All_Credly_Badges-Credly_Profile-FF6B00?style=for-the-badge&logo=credly&logoColor=white&labelColor=0d1117" />
-</a>
-
-</div>
-
----
-
-## 🐍 Contribution Snake
+## GitHub Activity
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ACESVAGE/ACESVAGE/output/github-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ACESVAGE/ACESVAGE/output/github-snake.svg">
-  <img alt="github-snake" src="https://raw.githubusercontent.com/ACESVAGE/ACESVAGE/output/github-snake-dark.svg">
+  <img alt="Contribution activity snake" src="https://raw.githubusercontent.com/ACESVAGE/ACESVAGE/output/github-snake-dark.svg" />
 </picture>
 
-<sub><i>🐍 Watch the snake devour my contributions</i></sub>
+<br/>
+
+<sub><i>Contribution activity</i></sub>
+
+<br/><br/>
+
+<img src="./assets/github-stats.svg" alt="GitHub activity summary for ACESVAGE" />
+
+<br/>
+
+<sub><a href="https://github.com/ACESVAGE#js-contribution-activity">View full contribution history</a></sub>
 
 </div>
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub activity summary for ACESVAGE](assets/github-stats.svg)
-
-[View contribution history](https://github.com/ACESVAGE#js-contribution-activity)
-
-## 🏆 GitHub Trophies
-
-| Trophy | Rank earned | Milestone |
-| --- | --- | --- |
-| Middle Repo Creator | B | Published 10 repositories |
-| First Friend | C | Reached my first follower |
-| First Star | C | Earned my first repository star |
-
----
-
-## 🌐 Connect
+## Connect
 
 <div align="center">
   <a href="https://github.com/ACESVAGE">

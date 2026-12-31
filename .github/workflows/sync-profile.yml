@@ -33,7 +33,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&theme=github_dark&hide_rank=true&show_icons=false
+          options: username=${{ github.repository_owner }}&theme=github_dark&hide_rank=true&show_icons=false&bg_color=0d1117&border_color=21262d&title_color=58a6ff&text_color=c9d1d9&border_radius=10
           path: assets/github-stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
