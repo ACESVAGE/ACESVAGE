@@ -27,7 +27,7 @@
 
 ---
 
-<!-- WHOAMI SECTION — with animated cyber GIF -->
+<!-- WHOAMI SECTION -->
 <table>
 <tr>
 <td width="55%" valign="middle">
@@ -51,9 +51,9 @@ profile = {
 
 <img src="./assets/soc-terminal.svg" width="380" alt="ACESVAGE SOC Terminal"/>
 <br/><br/>
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcTd1OGUxZjA3cTZxbGl1dXdheXFpdWF6bGEzb2NucnVncnpqNGRuaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26tn33aiTi1jkl6H6/giphy.gif" width="320"/>
+<img src="./assets/soc-status.svg" width="380" alt="SOC Defense Telemetry"/>
 <br/>
-<sub><i>🔒 Defending the perimeter...</i></sub>
+<sub><i>Blue Team · SOC Operations · Threat Detection</i></sub>
 
 </td>
 </tr>
@@ -247,9 +247,9 @@ nmap --script vuln --script-args=unsafe=1 -sV <target>
 
 <img src="./assets/nse-recon.svg" width="310" alt="Nmap NSE Recon Output"/>
 <br/><br/>
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOWg2dGh3c3lmNjU1a3p3MWpyeGE4Y2o2azM5OWNqZTdqMThkOWI5eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/077i6AULCXc0FKTj9s/giphy.gif" width="280"/>
+<img src="./assets/network-scan.svg" width="310" alt="Network Recon Telemetry"/>
 <br/>
-<sub><i>🔍 Scanning the network...</i></sub>
+<sub><i>Authorized reconnaissance &amp; service enumeration</i></sub>
 
 </td>
 </tr>
