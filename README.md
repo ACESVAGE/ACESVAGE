@@ -1,42 +1,45 @@
-<!-- HEADER BANNER — Animated waving gradient -->
+<!-- HEADER BANNER — Self-hosted SVG (dark & light mode aware) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00264d,100:00bfff&height=220&section=header&text=BROOKLYN&fontSize=70&fontColor=00bfff&fontAlignY=35&desc=🛡️%20Blue%20Team%20Operator%20|%20Defender%20of%20Digital%20Frontiers&descSize=18&descAlignY=55&descAlign=50&animation=fadeIn" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img alt="Brooklyn Bruce Kidiga — Aspiring Security Analyst" src="./assets/banner-dark.svg" width="100%" />
+  </picture>
 </div>
 
-<!-- TYPING SVG — Animated rotating text -->
+<br/>
+
+<!-- QUICK LINKS & PROFILE VIEWS -->
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=100&lines=%F0%9F%94%8D+Threat+Hunter+%7C+Log+Analyst+%7C+Network+Defender;%F0%9F%9B%A1%EF%B8%8F+Building+tools+to+detect+what+others+can't+see;%E2%9A%A1+Python+%C2%B7+C+%C2%B7+Bash+%C2%B7+JavaScript+%E2%80%94+Security+First" alt="Typing SVG" />
+  <a href="https://tryhackme.com/p/brooklynkidiga">
+    <img src="https://img.shields.io/badge/TryHackMe-brooklynkidiga-212C42?style=flat-square&logo=tryhackme&logoColor=white&labelColor=0d1117" alt="TryHackMe" />
   </a>
+  <a href="https://www.credly.com/users/brooklyn-kidiga">
+    <img src="https://img.shields.io/badge/Credly-Verified_Badges-FF6B00?style=flat-square&logo=credly&logoColor=white&labelColor=0d1117" alt="Credly" />
+  </a>
+  <a href="mailto:brooklynkidiga@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-58a6ff?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=ACESVAGE&style=flat-square&color=58a6ff&label=Profile+Views&labelColor=0d1117" alt="Profile Views" />
 </div>
 
 <br/>
 
-<!-- BLUE TEAM BADGE LINE + PROFILE VIEWS COUNTER -->
-<div align="center">
-  <img src="https://img.shields.io/badge/🛡️_BLUE_TEAM-DEFENDER-0077cc?style=for-the-badge&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/FOCUS-THREAT_HUNTING-00bfff?style=for-the-badge&logo=hackaday&logoColor=white&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/STATUS-LOCKED_IN-00ff88?style=for-the-badge&labelColor=0d1117" />
-  <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=ACESVAGE&style=for-the-badge&color=00bfff&label=PROFILE+VIEWS&labelColor=0d1117" />
-</div>
+---
 
-<br/>
-
-<!-- ═══════════════════ ANIMATED DIVIDER ═══════════════════ -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
-
-<!-- WHOAMI SECTION — with animated cyber GIF -->
+<!-- WHOAMI SECTION -->
 <table>
 <tr>
-<td width="55%">
+<td width="55%" valign="middle">
 
 ## 🧬 `whoami`
 
 ```python
 profile = {
+    "name":     "Brooklyn Bruce Kidiga",
     "handle":   "ACESVAGE",
-    "track":    "Blue Team / SOC Operations",
+    "role":     "Aspiring Security Analyst",
+    "focus":    ["SOC Operations", "Threat Detection", "Network Defense"],
     "building": ["python-security-toolkit", "c-threat-hunter", "linux-admin-scripts"],
     "training": "TryHackMe (Pre-Security ✅ -> Cybersecurity 101 🔄 -> SOC Level 1)",
     "rule":     "Fundamentals first. No black-box tools.",
@@ -44,20 +47,19 @@ profile = {
 ```
 
 </td>
-<td width="45%" align="center">
+<td width="45%" align="center" valign="middle">
 
 <img src="./assets/soc-terminal.svg" width="380" alt="ACESVAGE SOC Terminal"/>
 <br/><br/>
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcTd1OGUxZjA3cTZxbGl1dXdheXFpdWF6bGEzb2NucnVncnpqNGRuaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26tn33aiTi1jkl6H6/giphy.gif" width="320"/>
+<img src="./assets/soc-status.svg" width="380" alt="SOC Defense Telemetry"/>
 <br/>
-<sub><i>🔒 Defending the perimeter...</i></sub>
+<sub><i>Blue Team · SOC Operations · Threat Detection</i></sub>
 
 </td>
 </tr>
 </table>
 
-<!-- ═══════════════════ ANIMATED DIVIDER ═══════════════════ -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
+---
 
 ## 🛡️ The Blue Team Arsenal
 
@@ -128,8 +130,7 @@ I'm venturing deep into the **Blue Team** side of the cyber landscape — focuse
 
 </div>
 
-<!-- ═══════════════════ ANIMATED DIVIDER ═══════════════════ -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
+---
 
 ## ⚔️ Languages & Technologies
 
@@ -151,8 +152,7 @@ I'm venturing deep into the **Blue Team** side of the cyber landscape — focuse
 
 </div>
 
-<!-- ═══════════════════ ANIMATED DIVIDER ═══════════════════ -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
+---
 
 ## 🗡️ Featured Repositories — The Arsenal
 
@@ -219,14 +219,13 @@ A structured **30-script Bash suite** covering Linux administration and cybersec
 
 </details>
 
-<!-- ═══════════════════ ANIMATED DIVIDER ═══════════════════ -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
+---
 
 ## 🧠 Nmap Scripting Engine (NSE) — A Key Weapon
 
 <table>
 <tr>
-<td>
+<td width="58%" valign="middle">
 
 ```bash
 # 🔍 My go-to NSE recon workflow
@@ -244,13 +243,13 @@ nmap --script vuln --script-args=unsafe=1 -sV <target>
 ```
 
 </td>
-<td width="300" align="center">
+<td width="42%" align="center" valign="middle">
 
 <img src="./assets/nse-recon.svg" width="310" alt="Nmap NSE Recon Output"/>
 <br/><br/>
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOWg2dGh3c3lmNjU1a3p3MWpyeGE4Y2o2azM5OWNqZTdqMThkOWI5eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/077i6AULCXc0FKTj9s/giphy.gif" width="280"/>
+<img src="./assets/network-scan.svg" width="310" alt="Network Recon Telemetry"/>
 <br/>
-<sub><i>🔍 Scanning the network...</i></sub>
+<sub><i>Authorized reconnaissance &amp; service enumeration</i></sub>
 
 </td>
 </tr>
@@ -258,8 +257,7 @@ nmap --script vuln --script-args=unsafe=1 -sV <target>
 
 > I leverage NSE scripts heavily alongside my **custom Python recon tools** to build comprehensive target profiles during authorized assessments.
 
-<!-- ═══════════════════ ANIMATED DIVIDER ═══════════════════ -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
+---
 
 ## 🗺️ The Roadmap — What's Next
 
@@ -277,8 +275,7 @@ nmap --script vuln --script-args=unsafe=1 -sV <target>
 └── 🧪 Malware analysis sandbox tooling
 ```
 
-<!-- ═══════════════════ ANIMATED DIVIDER ═══════════════════ -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
+---
 
 ## 🎓 Certifications — The Foundation Path
 
@@ -429,8 +426,7 @@ The progression I'm working through is deliberate — Pre-Security builds the ne
 
 </div>
 
-<!-- ═══════════════════ ANIMATED DIVIDER ═══════════════════ -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
+---
 
 ## 🐍 Contribution Snake
 
@@ -446,8 +442,7 @@ The progression I'm working through is deliberate — Pre-Security builds the ne
 
 </div>
 
-<!-- ═══════════════════ ANIMATED DIVIDER ═══════════════════ -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
+---
 
 ## 📊 GitHub Stats
 
@@ -463,17 +458,22 @@ The progression I'm working through is deliberate — Pre-Security builds the ne
 | First Friend | C | Reached my first follower |
 | First Star | C | Earned my first repository star |
 
-<!-- ═══════════════════ ANIMATED DIVIDER ═══════════════════ -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
+---
 
 ## 🌐 Connect
 
 <div align="center">
   <a href="https://github.com/ACESVAGE">
-    <img src="https://img.shields.io/badge/GitHub-ACESVAGE-0d1117?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-ACESVAGE-0d1117?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://tryhackme.com/p/brooklynkidiga">
+    <img src="https://img.shields.io/badge/TryHackMe-brooklynkidiga-212C42?style=flat-square&logo=tryhackme&logoColor=white&labelColor=0d1117" alt="TryHackMe" />
+  </a>
+  <a href="https://www.credly.com/users/brooklyn-kidiga">
+    <img src="https://img.shields.io/badge/Credly-Verified_Badges-FF6B00?style=flat-square&logo=credly&logoColor=white&labelColor=0d1117" alt="Credly" />
   </a>
   <a href="mailto:brooklynkidiga@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-00bfff?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" />
+    <img src="https://img.shields.io/badge/Email-Contact_Me-58a6ff?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" />
   </a>
 </div>
 
@@ -481,11 +481,6 @@ The progression I'm working through is deliberate — Pre-Security builds the ne
 
 ---
 
-<!-- FOOTER BANNER — Animated waving gradient -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00264d,100:00bfff&height=120&section=footer" width="100%" />
-</div>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&pause=3000&color=555555&center=true&vCenter=true&repeat=true&width=500&height=30&lines=%E2%9A%A1+%22The+best+defense+is+a+well-instrumented+offense.%22;%F0%9F%9B%A1%EF%B8%8F+Building+the+shield%2C+one+commit+at+a+time." alt="Footer typing" />
+  <sub><b>Brooklyn Bruce Kidiga</b> (<code>@ACESVAGE</code>) · Aspiring Security Analyst · Blue Team &amp; SOC</sub>
 </div>

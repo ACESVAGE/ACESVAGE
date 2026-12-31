@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 250" width="420" height="250" role="img" aria-label="ACESVAGE SOC Terminal">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 242" width="420" height="242" role="img" aria-label="ACESVAGE SOC Terminal">
   <defs>
     <style>
-      .bg { fill: #0d1117; stroke: #1f2937; stroke-width: 1.5; }
+      .bg { fill: #0d1117; stroke: #21262d; stroke-width: 1.5; }
       .bar { fill: #161b22; }
-      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace; font-size: 12px; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11.5px; }
       .title { fill: #8b949e; font-size: 11px; font-weight: 600; }
-      .prompt { fill: #00ff88; font-weight: 700; }
+      .prompt { fill: #3fb950; font-weight: 700; }
       .cmd { fill: #e6edf3; }
-      .cyan { fill: #00bfff; }
+      .accent { fill: #58a6ff; }
       .muted { fill: #8b949e; }
-      .ok { fill: #00ff88; }
-      .warn { fill: #ffbd2e; }
-      .cursor { fill: #00bfff; }
+      .ok { fill: #3fb950; }
+      .warn { fill: #d29922; }
+      .cursor { fill: #58a6ff; }
       @keyframes blink {
         0%, 49% { opacity: 1; }
         50%, 100% { opacity: 0; }
@@ -28,41 +28,64 @@
       .l5 { opacity: 0; animation: fadeLine 0.3s ease forwards 2.2s; }
       .l6 { opacity: 0; animation: fadeLine 0.3s ease forwards 2.7s; }
       .l7 { opacity: 0; animation: fadeLine 0.3s ease forwards 3.2s; }
+      .l8 { opacity: 0; animation: fadeLine 0.3s ease forwards 3.7s; }
     </style>
   </defs>
 
   <!-- Terminal Window -->
-  <rect class="bg" x="1" y="1" width="418" height="248" rx="10" />
+  <rect class="bg" x="1" y="1" width="418" height="240" rx="10" />
   <path class="bar" d="M 1 11 Q 1 1 11 1 L 409 1 Q 419 1 419 11 L 419 32 L 1 32 Z" />
-  <line x1="1" y1="32" x2="419" y2="32" stroke="#1f2937" stroke-width="1" />
+  <line x1="1" y1="32" x2="419" y2="32" stroke="#21262d" stroke-width="1" />
 
   <!-- Window Controls -->
-  <circle cx="18" cy="16" r="5" fill="#ff5f56" />
-  <circle cx="36" cy="16" r="5" fill="#ffbd2e" />
-  <circle cx="54" cy="16" r="5" fill="#27c93f" />
-  <text class="mono title" x="145" y="20">acesvage@soc-lab:~</text>
+  <circle cx="18" cy="16" r="4.75" fill="#ff5f56" />
+  <circle cx="35" cy="16" r="4.75" fill="#ffbd2e" />
+  <circle cx="52" cy="16" r="4.75" fill="#27c93f" />
+  <text class="mono title" x="210" y="20" text-anchor="middle">acesvage@soc-lab:~</text>
 
   <!-- Terminal Lines -->
   <g class="mono l1">
-    <text x="16" y="56"><tspan class="prompt">└─$ </tspan><tspan class="cmd">./status.sh --blue-team</tspan></text>
+    <text x="18" y="56" class="prompt">└─$</text>
+    <text x="48" y="56" class="cmd">./status.sh --blue-team</text>
   </g>
   <g class="mono l2">
-    <text x="16" y="80"><tspan class="cyan">[+]</tspan><tspan class="muted"> operator : </tspan><tspan class="cmd">ACESVAGE</tspan></text>
+    <text x="18" y="80" class="accent">[+]</text>
+    <text x="48" y="80" class="muted">operator</text>
+    <text x="114" y="80" class="muted">:</text>
+    <text x="128" y="80" class="cmd">ACESVAGE</text>
   </g>
   <g class="mono l3">
-    <text x="16" y="102"><tspan class="cyan">[+]</tspan><tspan class="muted"> track    : </tspan><tspan class="cmd">SOC / Threat Hunting</tspan></text>
+    <text x="18" y="102" class="accent">[+]</text>
+    <text x="48" y="102" class="muted">role</text>
+    <text x="114" y="102" class="muted">:</text>
+    <text x="128" y="102" class="cmd">Aspiring Security Analyst</text>
   </g>
   <g class="mono l4">
-    <text x="16" y="124"><tspan class="ok">[✓]</tspan><tspan class="muted"> certs    : </tspan><tspan class="cmd">IBM · Cisco · RH124</tspan></text>
+    <text x="18" y="124" class="accent">[+]</text>
+    <text x="48" y="124" class="muted">focus</text>
+    <text x="114" y="124" class="muted">:</text>
+    <text x="128" y="124" class="cmd">SOC · Detection · NetSec</text>
   </g>
   <g class="mono l5">
-    <text x="16" y="146"><tspan class="warn">[~]</tspan><tspan class="muted"> training : </tspan><tspan class="cmd">THM Pre-Security (active)</tspan></text>
+    <text x="18" y="146" class="ok">[✓]</text>
+    <text x="48" y="146" class="muted">certs</text>
+    <text x="114" y="146" class="muted">:</text>
+    <text x="128" y="146" class="cmd">IBM · Cisco · RH124</text>
   </g>
   <g class="mono l6">
-    <text x="16" y="172"><tspan class="cyan">[i]</tspan><tspan class="muted"> arsenal  : </tspan><tspan class="ok">py-sec (7/30) · linux (5/30) · c (1/20)</tspan></text>
+    <text x="18" y="168" class="warn">[~]</text>
+    <text x="48" y="168" class="muted">training</text>
+    <text x="114" y="168" class="muted">:</text>
+    <text x="128" y="168" class="cmd">THM Cyber 101 (in progress)</text>
   </g>
   <g class="mono l7">
-    <text x="16" y="206"><tspan class="prompt">└─$ </tspan><tspan class="cmd">_</tspan></text>
-    <rect class="cursor c-blink" x="45" y="195" width="8" height="14" rx="1" />
+    <text x="18" y="190" class="accent">[i]</text>
+    <text x="48" y="190" class="muted">arsenal</text>
+    <text x="114" y="190" class="muted">:</text>
+    <text x="128" y="190" class="ok">py (9/30) · sh (6/30) · c (1/20)</text>
+  </g>
+  <g class="mono l8">
+    <text x="18" y="218" class="prompt">└─$</text>
+    <rect class="cursor c-blink" x="48" y="207" width="7.5" height="13.5" rx="1" />
   </g>
 </svg>
