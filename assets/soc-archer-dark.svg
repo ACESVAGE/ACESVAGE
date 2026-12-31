@@ -1,0 +1,261 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 138" width="880" height="138" role="img" aria-label="SOC Defender shooting an arrow to neutralize a threat alert">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#111822" />
+    </linearGradient>
+    <linearGradient id="arrowTrail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0" />
+      <stop offset="65%" stop-color="#58a6ff" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="floorGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#21262d" stop-opacity="0.2" />
+      <stop offset="15%" stop-color="#30363d" stop-opacity="0.9" />
+      <stop offset="85%" stop-color="#30363d" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#21262d" stop-opacity="0.2" />
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .eyebrow { font-size: 9.5px; font-weight: 600; letter-spacing: 1.3px; fill: #8b949e; }
+      .hud { font-size: 9.5px; font-weight: 600; letter-spacing: 1px; fill: #484f58; }
+      .status-alert { font-size: 8.5px; font-weight: 700; letter-spacing: 1px; fill: #f85149; }
+      .status-ok { font-size: 8.5px; font-weight: 700; letter-spacing: 1px; fill: #3fb950; }
+      .tag { font-size: 8.5px; font-weight: 600; letter-spacing: 0.8px; fill: #6e7681; }
+
+      /* Cel-animated bowstring states (3.6s loop) */
+      @keyframes drawnVis {
+        0%, 24% { opacity: 1; }
+        25%, 91% { opacity: 0; }
+        92%, 100% { opacity: 1; }
+      }
+      @keyframes restVis {
+        0%, 24% { opacity: 0; }
+        25%, 91% { opacity: 1; }
+        92%, 100% { opacity: 0; }
+      }
+      @keyframes drawArm {
+        0% { transform: translateX(4px); }
+        16%, 24% { transform: translateX(-8px); }
+        26% { transform: translateX(2px); }
+        32%, 90% { transform: translateX(0px); }
+        100% { transform: translateX(4px); }
+      }
+      @keyframes archerRecoil {
+        0%, 24% { transform: translateX(0px); }
+        26% { transform: translateX(-3px); }
+        34%, 100% { transform: translateX(0px); }
+      }
+
+      /* Flying arrow (launches at 25%, impacts at 59%) */
+      @keyframes arrowFly {
+        0%, 24% { transform: translateX(0px); opacity: 0; }
+        25% { transform: translateX(0px); opacity: 1; }
+        59% { transform: translateX(584px); opacity: 1; }
+        60%, 89% { transform: translateX(584px); opacity: 0.9; }
+        92%, 100% { transform: translateX(584px); opacity: 0; }
+      }
+      @keyframes trailFade {
+        0%, 24% { opacity: 0; }
+        28%, 55% { opacity: 1; }
+        60%, 100% { opacity: 0; }
+      }
+
+      /* Threat target -> impact -> mitigated shield */
+      @keyframes threatState {
+        0%, 58% { opacity: 1; }
+        60%, 90% { opacity: 0; }
+        93%, 100% { opacity: 1; }
+      }
+      @keyframes threatPulse {
+        0%, 100% { opacity: 0.9; transform: scale(1); }
+        50% { opacity: 0.35; transform: scale(1.18); }
+      }
+      @keyframes okState {
+        0%, 58% { opacity: 0; }
+        61%, 89% { opacity: 1; }
+        93%, 100% { opacity: 0; }
+      }
+      @keyframes impactRing {
+        0%, 58% { transform: scale(0.3); opacity: 0; }
+        60% { transform: scale(0.5); opacity: 0.95; }
+        74% { transform: scale(2.15); opacity: 0; }
+        100% { transform: scale(2.15); opacity: 0; }
+      }
+      @keyframes targetShake {
+        0%, 58% { transform: translateX(0px); }
+        60% { transform: translateX(5px); }
+        62% { transform: translateX(-3px); }
+        64% { transform: translateX(2px); }
+        66%, 100% { transform: translateX(0px); }
+      }
+
+      /* Spark bursts on impact */
+      @keyframes sp1 { 0%, 58% { opacity: 0; transform: translate(0, 0); } 60% { opacity: 1; transform: translate(-2px, -2px); } 72%, 100% { opacity: 0; transform: translate(-20px, -18px); } }
+      @keyframes sp2 { 0%, 58% { opacity: 0; transform: translate(0, 0); } 60% { opacity: 1; transform: translate(2px, -3px); } 72%, 100% { opacity: 0; transform: translate(18px, -22px); } }
+      @keyframes sp3 { 0%, 58% { opacity: 0; transform: translate(0, 0); } 60% { opacity: 1; transform: translate(-3px, 2px); } 72%, 100% { opacity: 0; transform: translate(-22px, 16px); } }
+      @keyframes sp4 { 0%, 58% { opacity: 0; transform: translate(0, 0); } 60% { opacity: 1; transform: translate(3px, 2px); } 72%, 100% { opacity: 0; transform: translate(20px, 18px); } }
+
+      /* HUD step highlights */
+      @keyframes hudDetect {
+        0%, 24% { fill: #58a6ff; }
+        25%, 92% { fill: #484f58; }
+        93%, 100% { fill: #58a6ff; }
+      }
+      @keyframes hudTriage {
+        0%, 24% { fill: #484f58; }
+        25%, 58% { fill: #58a6ff; }
+        59%, 100% { fill: #484f58; }
+      }
+      @keyframes hudContain {
+        0%, 58% { fill: #484f58; }
+        59%, 90% { fill: #3fb950; }
+        91%, 100% { fill: #484f58; }
+      }
+
+      /* Subtle floating packet motes */
+      @keyframes motePulse {
+        0%, 100% { opacity: 0.15; }
+        50% { opacity: 0.45; }
+      }
+
+      .drawn { animation: drawnVis 3.6s steps(1, end) infinite; }
+      .rest { animation: restVis 3.6s steps(1, end) infinite; }
+      .arm-draw { animation: drawArm 3.6s ease-in-out infinite; }
+      .archer-body { animation: archerRecoil 3.6s ease-out infinite; }
+      .flying-arrow { animation: arrowFly 3.6s cubic-bezier(0.25, 0.75, 0.45, 1) infinite; }
+      .trail { animation: trailFade 3.6s ease-out infinite; }
+      .threat { animation: threatState 3.6s steps(1, end) infinite; }
+      .threat-ring { transform-box: fill-box; transform-origin: center; animation: threatPulse 1.2s ease-in-out infinite; }
+      .mitigated { animation: okState 3.6s ease-out infinite; }
+      .burst-ring { transform-box: fill-box; transform-origin: center; animation: impactRing 3.6s ease-out infinite; }
+      .target-wrap { animation: targetShake 3.6s ease-out infinite; }
+      .spark1 { animation: sp1 3.6s ease-out infinite; }
+      .spark2 { animation: sp2 3.6s ease-out infinite; }
+      .spark3 { animation: sp3 3.6s ease-out infinite; }
+      .spark4 { animation: sp4 3.6s ease-out infinite; }
+      .h-detect { animation: hudDetect 3.6s linear infinite; }
+      .h-triage { animation: hudTriage 3.6s linear infinite; }
+      .h-contain { animation: hudContain 3.6s linear infinite; }
+      .m1 { animation: motePulse 2.4s ease-in-out infinite; }
+      .m2 { animation: motePulse 3.1s ease-in-out infinite 0.7s; }
+      .m3 { animation: motePulse 2.8s ease-in-out infinite 1.3s; }
+    </style>
+  </defs>
+
+  <!-- Card frame -->
+  <rect x="1" y="1" width="878" height="136" rx="12" fill="url(#bg)" stroke="#21262d" stroke-width="1.25" />
+
+  <!-- Top HUD bar -->
+  <circle cx="24" cy="20" r="3.5" fill="#3fb950" />
+  <text class="mono eyebrow" x="35" y="23">SOC RESPONSE LOOP</text>
+
+  <g transform="translate(852, 23)" text-anchor="end">
+    <text class="mono hud">
+      <tspan class="h-detect">DETECT</tspan>
+      <tspan fill="#30363d">  →  </tspan>
+      <tspan class="h-triage">TRIAGE</tspan>
+      <tspan fill="#30363d">  →  </tspan>
+      <tspan class="h-contain">CONTAIN</tspan>
+    </text>
+  </g>
+  <line x1="20" y1="33" x2="860" y2="33" stroke="#21262d" stroke-width="1" />
+
+  <!-- Subtle range lane guides & ambient telemetry dots -->
+  <line x1="126" y1="77" x2="732" y2="77" stroke="#21262d" stroke-width="1" stroke-dasharray="3 7" />
+  <circle class="m1" cx="265" cy="54" r="1.5" fill="#58a6ff" />
+  <circle class="m2" cx="435" cy="100" r="1.5" fill="#3fb950" />
+  <circle class="m3" cx="595" cy="58" r="1.5" fill="#58a6ff" />
+  <circle class="m1" cx="350" cy="64" r="1.2" fill="#8b949e" />
+  <circle class="m2" cx="515" cy="92" r="1.2" fill="#8b949e" />
+
+  <!-- Ground horizon line -->
+  <line x1="40" y1="111" x2="840" y2="111" stroke="url(#floorGrad)" stroke-width="1.25" />
+
+  <!-- Subtle role labels under archer & target -->
+  <text class="mono tag" x="84" y="125" text-anchor="middle">ANALYST</text>
+  <text class="mono tag threat" x="768" y="125" text-anchor="middle">ALERT</text>
+  <text class="mono status-ok mitigated" x="768" y="125" text-anchor="middle">MITIGATED</text>
+
+  <!-- Minimalist Stylized SOC Archer (outer g positions, inner g animates) -->
+  <g transform="translate(80, 77)">
+    <g class="archer-body">
+    <!-- Subtle headset/visor silhouette head -->
+    <circle cx="0" cy="-21" r="7.5" fill="#e6edf3" />
+    <rect x="2" y="-23.5" width="6.5" height="3.2" rx="1.2" fill="#58a6ff" />
+    <!-- Subtle cape/jacket tail -->
+    <path d="M -5 -12 L -14 14 L -4 14 L 0 0 Z" fill="#1f6feb" opacity="0.45" />
+    <!-- Torso -->
+    <path d="M -6 -12 L 5 -12 L 7 11 L -5 11 Z" fill="#c9d1d9" />
+    <!-- Stance legs -->
+    <path d="M -3 10 L -11 33 M 4 10 L 12 33" stroke="#8b949e" stroke-width="3.2" stroke-linecap="round" />
+    <!-- Forward bow arm -->
+    <line x1="4" y1="-6" x2="26" y2="-1" stroke="#c9d1d9" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Bow curve -->
+    <path d="M 22 -24 Q 37 0 22 24" fill="none" stroke="#58a6ff" stroke-width="2.5" stroke-linecap="round" />
+
+    <!-- Bowstring (drawn state) -->
+    <g class="drawn">
+      <polyline points="22,-24 6,0 22,24" fill="none" stroke="#8b949e" stroke-width="1.2" stroke-linejoin="round" />
+      <!-- Nocked arrow -->
+      <line x1="6" y1="0" x2="40" y2="0" stroke="#e6edf3" stroke-width="2" stroke-linecap="round" />
+      <polygon points="40,0 33,-3.5 33,3.5" fill="#3fb950" />
+    </g>
+
+    <!-- Bowstring (released / rest state) -->
+    <g class="rest">
+      <line x1="22" y1="-24" x2="22" y2="24" stroke="#8b949e" stroke-width="1.2" />
+    </g>
+
+    <!-- Drawing arm (animates back & snaps forward) -->
+    <g class="arm-draw">
+      <line x1="-2" y1="-8" x2="10" y2="0" stroke="#e6edf3" stroke-width="2.8" stroke-linecap="round" />
+      <circle cx="10" cy="0" r="2.1" fill="#58a6ff" />
+    </g>
+    </g>
+  </g>
+
+  <!-- Flying Arrow + Motion Trail (outer g positions, inner g animates) -->
+  <g transform="translate(126, 77)">
+    <g class="flying-arrow">
+    <rect class="trail" x="-78" y="-1.5" width="76" height="3" rx="1.5" fill="url(#arrowTrail)" />
+    <!-- Fletching -->
+    <path d="M 0 0 L -7 -4.5 L -2 -4.5 L 3 0 L -2 4.5 L -7 4.5 Z" fill="#58a6ff" />
+    <!-- Shaft -->
+    <line x1="0" y1="0" x2="34" y2="0" stroke="#e6edf3" stroke-width="2.2" stroke-linecap="round" />
+    <!-- Glowing tip -->
+    <polygon points="40,0 31,-4.2 31,4.2" fill="#3fb950" />
+    </g>
+  </g>
+
+  <!-- Threat Target / Shield Reticle (outer g positions, inner g animates) -->
+  <g transform="translate(768, 77)">
+    <g class="target-wrap">
+    <!-- Outer expanding hit ring -->
+    <circle class="burst-ring" cx="0" cy="0" r="22" fill="none" stroke="#3fb950" stroke-width="2" />
+
+    <!-- Radial impact sparks -->
+    <circle class="spark1" cx="0" cy="0" r="2.5" fill="#3fb950" />
+    <circle class="spark2" cx="0" cy="0" r="2" fill="#58a6ff" />
+    <circle class="spark3" cx="0" cy="0" r="2" fill="#58a6ff" />
+    <circle class="spark4" cx="0" cy="0" r="2.5" fill="#3fb950" />
+
+    <!-- Threat state (pulsing alert reticle) -->
+    <g class="threat">
+      <circle class="threat-ring" cx="0" cy="0" r="23" fill="none" stroke="#f85149" stroke-width="1.25" stroke-opacity="0.45" />
+      <circle cx="0" cy="0" r="18" fill="#f85149" fill-opacity="0.08" stroke="#f85149" stroke-width="1.5" />
+      <polygon points="0,-10 10,0 0,10 -10,0" fill="#f85149" fill-opacity="0.85" />
+      <text class="mono" x="0" y="3.5" text-anchor="middle" font-size="10" font-weight="700" fill="#0d1117">!</text>
+    </g>
+
+    <!-- Mitigated state (verified green shield) -->
+    <g class="mitigated">
+      <circle cx="0" cy="0" r="21" fill="#3fb950" fill-opacity="0.1" stroke="#3fb950" stroke-width="1.75" />
+      <path d="M 0 -13 L 10.5 -8.5 L 10.5 0.5 C 10.5 7 6 11.5 0 14.5 C -6 11.5 -10.5 7 -10.5 0.5 L -10.5 -8.5 Z"
+            fill="#0d1117" stroke="#3fb950" stroke-width="1.75" stroke-linejoin="round" />
+      <path d="M -4.5 0.5 L -1.2 3.8 L 5 -3" fill="none" stroke="#3fb950" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    </g>
+  </g>
+</svg>

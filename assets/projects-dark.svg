@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 154" width="880" height="154" role="img" aria-label="Featured Security Toolkits Progress">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .lang { font-size: 10.5px; font-weight: 500; }
+      .pct { font-size: 10px; font-weight: 600; }
+      .title { font-size: 14.5px; font-weight: 700; letter-spacing: -0.2px; }
+      .desc { font-size: 11.5px; font-weight: 400; }
+      .foot { font-size: 10.5px; font-weight: 500; }
+    </style>
+  </defs>
+  <g transform="translate(0, 0)">
+    <defs>
+      <linearGradient id="cardBg-dark-0" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#0d1117" />
+        <stop offset="100%" stop-color="#111822" />
+      </linearGradient>
+      <linearGradient id="barGrad-dark-0" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#58a6ff" />
+        <stop offset="100%" stop-color="#3fb950" />
+      </linearGradient>
+    </defs>
+    <rect x="0.75" y="0.75" width="278.5" height="152.5" rx="12" fill="url(#cardBg-dark-0)" stroke="#21262d" stroke-width="1.25" />
+    <circle cx="25" cy="26" r="4" fill="#3572A5" />
+    <text class="mono lang" x="35" y="30" fill="#6e7681">Python</text>
+    <rect x="218" y="16" width="42" height="19" rx="5" fill="#161b22" stroke="#21262d" stroke-width="1" />
+    <text class="mono pct" x="239" y="29" text-anchor="middle" fill="#c9d1d9">30%</text>
+    <text class="sans title" x="20" y="60" fill="#58a6ff">python-security-toolkit</text>
+    <text class="sans desc" x="20" y="81" fill="#8b949e">Recon, scanning &amp; SOC automation</text>
+    <rect x="20" y="109" width="240" height="6" rx="3" fill="#161b22" />
+    <rect x="20" y="109" width="72" height="6" rx="3" fill="url(#barGrad-dark-0)" />
+    <text class="mono foot" x="20" y="135" fill="#c9d1d9">9 / 30 deployed</text>
+    <text class="mono foot" x="260" y="135" text-anchor="end" fill="#6e7681">MIT</text>
+  </g>
+  <g transform="translate(300, 0)">
+    <defs>
+      <linearGradient id="cardBg-dark-1" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#0d1117" />
+        <stop offset="100%" stop-color="#111822" />
+      </linearGradient>
+      <linearGradient id="barGrad-dark-1" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#58a6ff" />
+        <stop offset="100%" stop-color="#3fb950" />
+      </linearGradient>
+    </defs>
+    <rect x="0.75" y="0.75" width="278.5" height="152.5" rx="12" fill="url(#cardBg-dark-1)" stroke="#21262d" stroke-width="1.25" />
+    <circle cx="25" cy="26" r="4" fill="#3fb950" />
+    <text class="mono lang" x="35" y="30" fill="#6e7681">Bash</text>
+    <rect x="218" y="16" width="42" height="19" rx="5" fill="#161b22" stroke="#21262d" stroke-width="1" />
+    <text class="mono pct" x="239" y="29" text-anchor="middle" fill="#c9d1d9">20%</text>
+    <text class="sans title" x="20" y="60" fill="#58a6ff">linux-admin-scripts</text>
+    <text class="sans desc" x="20" y="81" fill="#8b949e">Linux sysadmin &amp; security scripts</text>
+    <rect x="20" y="109" width="240" height="6" rx="3" fill="#161b22" />
+    <rect x="20" y="109" width="48" height="6" rx="3" fill="url(#barGrad-dark-1)" />
+    <text class="mono foot" x="20" y="135" fill="#c9d1d9">6 / 30 deployed</text>
+    <text class="mono foot" x="260" y="135" text-anchor="end" fill="#6e7681">MIT</text>
+  </g>
+  <g transform="translate(600, 0)">
+    <defs>
+      <linearGradient id="cardBg-dark-2" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#0d1117" />
+        <stop offset="100%" stop-color="#111822" />
+      </linearGradient>
+      <linearGradient id="barGrad-dark-2" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#58a6ff" />
+        <stop offset="100%" stop-color="#3fb950" />
+      </linearGradient>
+    </defs>
+    <rect x="0.75" y="0.75" width="278.5" height="152.5" rx="12" fill="url(#cardBg-dark-2)" stroke="#21262d" stroke-width="1.25" />
+    <circle cx="25" cy="26" r="4" fill="#8b949e" />
+    <text class="mono lang" x="35" y="30" fill="#6e7681">C</text>
+    <rect x="218" y="16" width="42" height="19" rx="5" fill="#161b22" stroke="#21262d" stroke-width="1" />
+    <text class="mono pct" x="239" y="29" text-anchor="middle" fill="#c9d1d9">5%</text>
+    <text class="sans title" x="20" y="60" fill="#58a6ff">c-threat-hunter</text>
+    <text class="sans desc" x="20" y="81" fill="#8b949e">Binary analysis &amp; threat hunting</text>
+    <rect x="20" y="109" width="240" height="6" rx="3" fill="#161b22" />
+    <rect x="20" y="109" width="12" height="6" rx="3" fill="url(#barGrad-dark-2)" />
+    <text class="mono foot" x="20" y="135" fill="#c9d1d9">1 / 20 deployed</text>
+    <text class="mono foot" x="260" y="135" text-anchor="end" fill="#6e7681">MIT</text>
+  </g>
+</svg>

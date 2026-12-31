@@ -9,6 +9,7 @@ Synchronizes ACESVAGE GitHub profile README with latest status across:
 Works both locally (inspecting filesystem / git) and in GitHub Actions (via GitHub API).
 """
 
+import html
 import os
 import sys
 import json
@@ -208,30 +209,139 @@ A structured **30-script Bash suite** covering Linux administration and cybersec
     if re.search(trophy_pattern, content):
         content = re.sub(trophy_pattern, trophy_clean, content)
 
-    # Update Roadmap section
-    roadmap_block = """## 🗺️ The Roadmap — What's Next
-
-```
-🔄 Currently Building:
-├── 🐍 Python Toolkit: Network scanning (host_discovery ✅, port_scanner ✅, banner_grabber ✅, network_mapper ✅, vuln_scanner ⏳)
-├── ⚙️ C Threat Hunter: Static analysis (pe_header_parser ✅, elf_header_parser ⏳)
-├── 🐧 Linux Admin Suite: Core sysadmin (user_mgmt ✅, disk_mgmt ✅, net_mgmt ✅, backup ✅, monitor ✅, log_mgr ✅, service_mgr ⏳)
-└── 🔐 Hardening & Memory analysis: SSH auditor, SSL validator & RWX detection
-
-🎯 On the Horizon:
-├── 🏴 CTF challenge scripts & writeups
-├── 📡 SIEM integration & log correlation
-├── 🕵️ Full incident response automation
-└── 🧪 Malware analysis sandbox tooling
-```"""
-    roadmap_pattern = r"(?s)## 🗺️ The Roadmap — What's Next\s*```.*?```"
-    if re.search(roadmap_pattern, content):
-        content = re.sub(roadmap_pattern, roadmap_block, content)
+    # Roadmap section is maintained directly as a compact Markdown table in README.md
 
     if content != original:
         readme_path.write_text(content, encoding="utf-8")
         return True
     return False
+
+
+PROJECTS_META = [
+    {
+        "repo": "python-security-toolkit",
+        "lang": "Python",
+        "lang_color": "#3572A5",
+        "desc": "Recon, scanning & SOC automation",
+        "license": "MIT",
+        "default_count": 9,
+        "total": 30,
+    },
+    {
+        "repo": "linux-admin-scripts",
+        "lang": "Bash",
+        "lang_color": "#3fb950",
+        "desc": "Linux sysadmin & security scripts",
+        "license": "MIT",
+        "default_count": 6,
+        "total": 30,
+    },
+    {
+        "repo": "c-threat-hunter",
+        "lang": "C",
+        "lang_color": "#8b949e",
+        "desc": "Binary analysis & threat hunting",
+        "license": "MIT",
+        "default_count": 1,
+        "total": 20,
+    },
+]
+
+
+def render_projects_svg(status: dict, theme: str = "dark") -> str:
+    if theme == "light":
+        bg = "#ffffff"
+        bg2 = "#f6f8fa"
+        border = "#d0d7de"
+        title_color = "#0969da"
+        desc_color = "#57606a"
+        muted = "#6e7781"
+        text = "#24292f"
+        track = "#e6ebf1"
+        bar_a = "#0969da"
+        bar_b = "#1a7f37"
+        pct_bg = "#eef3f8"
+    else:
+        bg = "#0d1117"
+        bg2 = "#111822"
+        border = "#21262d"
+        title_color = "#58a6ff"
+        desc_color = "#8b949e"
+        muted = "#6e7681"
+        text = "#c9d1d9"
+        track = "#161b22"
+        bar_a = "#58a6ff"
+        bar_b = "#3fb950"
+        pct_bg = "#161b22"
+
+    cards = []
+    card_w = 280
+    gap = 20
+    track_w = 240
+    for idx, meta in enumerate(PROJECTS_META):
+        x = idx * (card_w + gap)
+        info = status.get(meta["repo"]) or {}
+        count = int(info.get("deployed_count", meta["default_count"]))
+        total = int(info.get("total", meta["total"]))
+        pct = max(0, min(100, round((count / total) * 100))) if total else 0
+        fill_w = max(8, round(track_w * (pct / 100))) if count > 0 else 0
+        grad_id = f"barGrad-{theme}-{idx}"
+        bg_id = f"cardBg-{theme}-{idx}"
+        cards.append(f"""  <g transform="translate({x}, 0)">
+    <defs>
+      <linearGradient id="{bg_id}" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="{bg}" />
+        <stop offset="100%" stop-color="{bg2}" />
+      </linearGradient>
+      <linearGradient id="{grad_id}" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="{bar_a}" />
+        <stop offset="100%" stop-color="{bar_b}" />
+      </linearGradient>
+    </defs>
+    <rect x="0.75" y="0.75" width="{card_w - 1.5}" height="152.5" rx="12" fill="url(#{bg_id})" stroke="{border}" stroke-width="1.25" />
+    <circle cx="25" cy="26" r="4" fill="{meta["lang_color"]}" />
+    <text class="mono lang" x="35" y="30" fill="{muted}">{meta["lang"]}</text>
+    <rect x="218" y="16" width="42" height="19" rx="5" fill="{pct_bg}" stroke="{border}" stroke-width="1" />
+    <text class="mono pct" x="239" y="29" text-anchor="middle" fill="{text}">{pct}%</text>
+    <text class="sans title" x="20" y="60" fill="{title_color}">{html.escape(meta["repo"])}</text>
+    <text class="sans desc" x="20" y="81" fill="{desc_color}">{html.escape(meta["desc"])}</text>
+    <rect x="20" y="109" width="{track_w}" height="6" rx="3" fill="{track}" />
+    <rect x="20" y="109" width="{fill_w}" height="6" rx="3" fill="url(#{grad_id})" />
+    <text class="mono foot" x="20" y="135" fill="{text}">{count} / {total} deployed</text>
+    <text class="mono foot" x="260" y="135" text-anchor="end" fill="{muted}">{meta["license"]}</text>
+  </g>""")
+
+    joined = "\n".join(cards)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 154" width="880" height="154" role="img" aria-label="Featured Security Toolkits Progress">
+  <defs>
+    <style>
+      .sans {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Arial, sans-serif; }}
+      .mono {{ font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }}
+      .lang {{ font-size: 10.5px; font-weight: 500; }}
+      .pct {{ font-size: 10px; font-weight: 600; }}
+      .title {{ font-size: 14.5px; font-weight: 700; letter-spacing: -0.2px; }}
+      .desc {{ font-size: 11.5px; font-weight: 400; }}
+      .foot {{ font-size: 10.5px; font-weight: 500; }}
+    </style>
+  </defs>
+{joined}
+</svg>
+"""
+
+
+def update_projects_svgs(base_dir: Path, status: dict) -> bool:
+    assets_dir = base_dir / "assets"
+    assets_dir.mkdir(parents=True, exist_ok=True)
+    changed = False
+    for theme in ("dark", "light"):
+        out_path = assets_dir / f"projects-{theme}.svg"
+        svg = render_projects_svg(status, theme)
+        existing = out_path.read_text(encoding="utf-8") if out_path.exists() else ""
+        if svg != existing:
+            out_path.write_text(svg, encoding="utf-8")
+            changed = True
+    return changed
+
 
 def main():
     base_dir = get_base_dir()
@@ -249,11 +359,12 @@ def main():
             print(f"  - {name}: [not found or API limit]")
             
     print("[INFO] Updating README.md...")
-    changed = update_readme(readme_path, status)
-    if changed:
-        print("[SUCCESS] README.md was synchronized and updated.")
+    readme_changed = update_readme(readme_path, status)
+    svgs_changed = update_projects_svgs(base_dir, status)
+    if readme_changed or svgs_changed:
+        print("[SUCCESS] Profile README/SVGs synchronized and updated.")
     else:
-        print("[INFO] README.md is already up to date.")
+        print("[INFO] Profile README and SVGs are already up to date.")
 
 if __name__ == "__main__":
     main()
