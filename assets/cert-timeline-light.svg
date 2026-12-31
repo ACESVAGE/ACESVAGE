@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 132" width="880" height="132" role="img" aria-label="Certification and Training Roadmap Timeline">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f6f8fa" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .eyebrow { font-size: 9.5px; font-weight: 600; letter-spacing: 1.4px; fill: #57606a; }
+      .legend { font-size: 9.5px; font-weight: 500; fill: #57606a; }
+      .org { font-size: 10.5px; font-weight: 600; fill: #1f2328; }
+      .org-muted { font-size: 10.5px; font-weight: 600; fill: #57606a; }
+      .sub { font-size: 10px; font-weight: 400; fill: #57606a; }
+      .sub-muted { font-size: 10px; font-weight: 400; fill: #6e7781; }
+      .st-ok { font-size: 8.5px; font-weight: 600; letter-spacing: 0.8px; fill: #1a7f37; }
+      .st-now { font-size: 8.5px; font-weight: 600; letter-spacing: 0.8px; fill: #0969da; }
+      .st-next { font-size: 8.5px; font-weight: 600; letter-spacing: 0.8px; fill: #6e7781; }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.8; transform: scale(1); }
+        50% { opacity: 0.2; transform: scale(1.75); }
+      }
+      .active-ring {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulse 2.4s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="878" height="130" rx="12" fill="url(#bg)" stroke="#d0d7de" stroke-width="1.25" />
+
+  <!-- Header & Legend -->
+  <text class="mono eyebrow" x="28" y="25">CERTIFICATION &amp; TRAINING TIMELINE</text>
+  <g transform="translate(612, 22)">
+    <circle cx="0" cy="0" r="3.5" fill="#1a7f37" />
+    <text class="mono legend" x="9" y="3">Completed</text>
+    <circle cx="88" cy="0" r="3.5" fill="#0969da" />
+    <text class="mono legend" x="97" y="3">In Progress</text>
+    <circle cx="188" cy="0" r="3.5" fill="#ffffff" stroke="#6e7781" stroke-width="1.5" />
+    <text class="mono legend" x="197" y="3">Planned</text>
+  </g>
+  <line x1="28" y1="36" x2="852" y2="36" stroke="#d8dee4" stroke-width="1" />
+
+  <!-- Progress Track (nodes at 76, 197, 319, 440, 561, 683, 804) -->
+  <line x1="76" y1="71" x2="440" y2="71" stroke="#1a7f37" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="440" y1="71" x2="561" y2="71" stroke="#0969da" stroke-width="2.5" stroke-dasharray="5 5" />
+  <line x1="561" y1="71" x2="804" y2="71" stroke="#d0d7de" stroke-width="2" />
+
+  <!-- Node 1: IBM -->
+  <text class="sans org" x="76" y="55" text-anchor="middle">IBM</text>
+  <circle cx="76" cy="71" r="7" fill="#ffffff" stroke="#1a7f37" stroke-width="2" />
+  <circle cx="76" cy="71" r="3" fill="#1a7f37" />
+  <text class="sans sub" x="76" y="95" text-anchor="middle">Cyber Fund.</text>
+  <text class="mono st-ok" x="76" y="111" text-anchor="middle">VERIFIED</text>
+
+  <!-- Node 2: Cisco -->
+  <text class="sans org" x="197" y="55" text-anchor="middle">Cisco</text>
+  <circle cx="197" cy="71" r="7" fill="#ffffff" stroke="#1a7f37" stroke-width="2" />
+  <circle cx="197" cy="71" r="3" fill="#1a7f37" />
+  <text class="sans sub" x="197" y="95" text-anchor="middle">Industrial Sec.</text>
+  <text class="mono st-ok" x="197" y="111" text-anchor="middle">VERIFIED</text>
+
+  <!-- Node 3: Red Hat -->
+  <text class="sans org" x="319" y="55" text-anchor="middle">Red Hat</text>
+  <circle cx="319" cy="71" r="7" fill="#ffffff" stroke="#1a7f37" stroke-width="2" />
+  <circle cx="319" cy="71" r="3" fill="#1a7f37" />
+  <text class="sans sub" x="319" y="95" text-anchor="middle">RH124 v10</text>
+  <text class="mono st-ok" x="319" y="111" text-anchor="middle">VERIFIED</text>
+
+  <!-- Node 4: THM Pre-Security -->
+  <text class="sans org" x="440" y="55" text-anchor="middle">TryHackMe</text>
+  <circle cx="440" cy="71" r="7" fill="#ffffff" stroke="#1a7f37" stroke-width="2" />
+  <circle cx="440" cy="71" r="3" fill="#1a7f37" />
+  <text class="sans sub" x="440" y="95" text-anchor="middle">Pre-Security</text>
+  <text class="mono st-ok" x="440" y="111" text-anchor="middle">DONE</text>
+
+  <!-- Node 5: THM Cybersecurity 101 (Active) -->
+  <text class="sans org" x="561" y="55" text-anchor="middle">TryHackMe</text>
+  <circle class="active-ring" cx="561" cy="71" r="7" fill="#0969da" opacity="0.35" />
+  <circle cx="561" cy="71" r="7" fill="#ffffff" stroke="#0969da" stroke-width="2.25" />
+  <circle cx="561" cy="71" r="3" fill="#0969da" />
+  <text class="sans sub" x="561" y="95" text-anchor="middle">Cyber 101</text>
+  <text class="mono st-now" x="561" y="111" text-anchor="middle">ACTIVE</text>
+
+  <!-- Node 6: THM SOC Level 1 -->
+  <text class="sans org-muted" x="683" y="55" text-anchor="middle">TryHackMe</text>
+  <circle cx="683" cy="71" r="6.5" fill="#ffffff" stroke="#8c959f" stroke-width="1.75" />
+  <text class="sans sub-muted" x="683" y="95" text-anchor="middle">SOC Level 1</text>
+  <text class="mono st-next" x="683" y="111" text-anchor="middle">UP NEXT</text>
+
+  <!-- Node 7: Security+ -->
+  <text class="sans org-muted" x="804" y="55" text-anchor="middle">CompTIA</text>
+  <circle cx="804" cy="71" r="6.5" fill="#ffffff" stroke="#8c959f" stroke-width="1.75" />
+  <text class="sans sub-muted" x="804" y="95" text-anchor="middle">Security+</text>
+  <text class="mono st-next" x="804" y="111" text-anchor="middle">TARGET</text>
+</svg>

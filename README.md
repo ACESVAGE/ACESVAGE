@@ -104,12 +104,22 @@ I'm building toward a **Blue Team / SOC Analyst** role with a focus on **threat 
 ## Featured Projects
 
 <div align="center">
-
-[![python-security-toolkit](https://github-readme-stats.vercel.app/api/pin/?username=ACESVAGE&repo=python-security-toolkit&theme=github_dark&bg_color=0d1117&border_color=21262d&icon_color=58a6ff&title_color=58a6ff&text_color=c9d1d9)](https://github.com/ACESVAGE/python-security-toolkit)
-[![c-threat-hunter](https://github-readme-stats.vercel.app/api/pin/?username=ACESVAGE&repo=c-threat-hunter&theme=github_dark&bg_color=0d1117&border_color=21262d&icon_color=58a6ff&title_color=58a6ff&text_color=c9d1d9)](https://github.com/ACESVAGE/c-threat-hunter)
-[![linux-admin-scripts](https://github-readme-stats.vercel.app/api/pin/?username=ACESVAGE&repo=linux-admin-scripts&theme=github_dark&bg_color=0d1117&border_color=21262d&icon_color=58a6ff&title_color=58a6ff&text_color=c9d1d9)](https://github.com/ACESVAGE/linux-admin-scripts)
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg">
+    <img alt="Featured security toolkits progress" src="./assets/projects-dark.svg" width="100%" />
+  </picture>
+  <br/>
+  <sub>
+    <a href="https://github.com/ACESVAGE/python-security-toolkit"><b>python-security-toolkit</b></a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/ACESVAGE/linux-admin-scripts"><b>linux-admin-scripts</b></a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/ACESVAGE/c-threat-hunter"><b>c-threat-hunter</b></a>
+  </sub>
 </div>
+
+<br/>
 
 <details>
 <summary>🛡️ <b>python-security-toolkit</b> — 30-script Python security suite (9/30 deployed)</summary>
@@ -166,6 +176,16 @@ A structured **30-script Bash suite** covering Linux administration and cybersec
 
 <br/>
 
+### More Projects
+
+| Area | Repository | Highlights |
+|:---|:---|:---|
+| **AppSec & AI** | [secure-agent-skills](https://github.com/ACESVAGE/secure-agent-skills) | Agent skills for Claude, Gemini/Antigravity & Codex aligned with **OWASP ASVS 5.0** |
+| **Systems (C)** | [msh](https://github.com/ACESVAGE/msh-SCT212-0452-2024) · [myalloc](https://github.com/ACESVAGE/malloc-SCT212-0452-2024) | Custom Unix shell (`fork`/`execvp`/signals) & `sbrk()` memory allocator (29/29 ASan tests) |
+| **Full-Stack** | [ledgr_finance](https://github.com/ACESVAGE/ledgr_finance) · [spendwise](https://github.com/ACESVAGE/spendwise) | Retail & personal finance web apps (Node.js, Express, PostgreSQL, Docker Compose) |
+
+<br/>
+
 <details>
 <summary><b>Example Network Enumeration Workflow (Nmap NSE)</b></summary>
 <br/>
@@ -215,6 +235,16 @@ nmap --script ssh-brute,ftp-brute \
 ---
 
 ## Certifications & Training
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cert-timeline-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/cert-timeline-light.svg">
+    <img alt="Certification and training roadmap timeline" src="./assets/cert-timeline-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<br/>
 
 ### Verified Credentials
 

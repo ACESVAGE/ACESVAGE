@@ -41,8 +41,8 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet -- README.md assets/github-stats.svg; then
-            git add README.md assets/github-stats.svg
+          if ! git diff --quiet -- README.md assets/github-stats.svg assets/projects-dark.svg assets/projects-light.svg; then
+            git add README.md assets/github-stats.svg assets/projects-dark.svg assets/projects-light.svg
             git commit -m "chore(sync): autonomously update profile README with latest repo status [skip ci]"
             git push
           else
