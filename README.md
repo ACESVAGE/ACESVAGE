@@ -35,28 +35,27 @@
 <tr>
 <td width="55%" valign="middle">
 
-## `$ whoami`
+## `whoami`
 
-### Brooklyn Bruce Kidiga
-**`ACESVAGE`** · Aspiring Security Analyst
-
-<br/>
-
-**Focus**<br/>
-SOC operations · Threat detection · Network defense
-
-**Currently learning**<br/>
-TryHackMe Cybersecurity 101
-
-**Building**<br/>
-Python security toolkit · C threat hunter · Linux admin scripts
-
-<sub>Fundamentals first. No black-box tools.</sub>
+```python
+profile = {
+    "name":     "Brooklyn Bruce Kidiga",
+    "handle":   "ACESVAGE",
+    "role":     "Aspiring Security Analyst",
+    "focus":    ["SOC Operations", "Threat Detection", "Network Defense"],
+    "building": ["python-security-toolkit", "c-threat-hunter", "linux-admin-scripts"],
+    "training": "TryHackMe (Pre-Security ✅ -> Cybersecurity 101 🔄 -> SOC Level 1)",
+    "rule":     "Fundamentals first. No black-box tools.",
+}
+```
 
 </td>
 <td width="45%" align="center" valign="middle">
 
 <img src="./assets/soc-terminal.svg" width="380" alt="ACESVAGE SOC Terminal"/>
+<br/><br/>
+<img src="./assets/soc-status.svg" width="380" alt="SOC Defense Telemetry"/>
+<br/>
 <sub><i>Blue Team · SOC Operations · Threat Detection</i></sub>
 
 </td>
