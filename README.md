@@ -17,6 +17,9 @@
   <a href="https://www.credly.com/users/brooklyn-kidiga">
     <img src="https://img.shields.io/badge/Credly-Verified_Badges-FF6B00?style=flat-square&logo=credly&logoColor=white&labelColor=0d1117" alt="Credly" />
   </a>
+  <a href="https://brooklyns-security-stack.pages.dev/">
+    <img src="https://img.shields.io/badge/Personal_Site-Lab_Notes-a54731?style=flat-square&logo=astro&logoColor=white&labelColor=0d1117" alt="Brooklyn's Lab Notes" />
+  </a>
   <a href="mailto:brooklynkidiga@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact_Me-58a6ff?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" />
   </a>
