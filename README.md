@@ -99,17 +99,19 @@ I'm building toward a **Blue Team / SOC Analyst** role with a focus on **threat 
 ## Languages & Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,bash,js,nodejs,docker,linux,java&theme=dark&perline=8" alt="Languages and technologies" />
+  <img src="https://skillicons.dev/icons?i=python,c,bash,js,nodejs,docker,linux,java,express,postgres&theme=dark&perline=10" alt="Languages and technologies" />
 </div>
 
 <br/>
 
-| Language | Primary Use |
+| Technology | Primary Use |
 |:---|:---|
 | **Python** | Security automation, recon tools, network scanning, log analysis |
 | **Bash** | Linux administration, system hardening, network diagnostics |
 | **C** | Binary parsing, static analysis, and OS internals (`c-threat-hunter`) |
 | **JavaScript / Node.js** | Web apps, backend APIs, security dashboards |
+| **Express.js** | Backend APIs and web services |
+| **PostgreSQL** | Relational data modeling, SQL queries, and persistent application data |
 | **Java** | Object-oriented programming and Android development |
 
 ---
