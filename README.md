@@ -191,6 +191,15 @@ A structured **30-script Bash suite** covering Linux administration and cybersec
 
 <br/>
 
+## Live Security Stack
+
+<div align="center">
+  <a href="https://brooklyns-security-stack.brooklynkidiga.workers.dev/"><strong>Explore my Security Stack →</strong></a>
+  <p>Browse my security projects, SIEM investigation write-ups, and log analysis across endpoints and Docker containers, along with my home lab and VirtualBox setup.</p>
+</div>
+
+<br/>
+
 ### More Projects
 
 | Area | Repository | Highlights |
