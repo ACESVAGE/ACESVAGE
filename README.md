@@ -195,7 +195,7 @@ A structured **30-script Bash suite** covering Linux administration and cybersec
 
 <div align="center">
   <a href="https://brooklyns-security-stack.brooklynkidiga.workers.dev/"><strong>Explore my Security Stack →</strong></a>
-  <p>Browse my security projects, SIEM investigation write-ups, and log analysis across endpoints and Docker containers, along with my home lab and VirtualBox setup.</p>
+  <p>Browse my security projects, SIEM investigation write-ups, and log analysis across endpoints and Docker containers. See how my home lab and VirtualBox setup supports penetration testing and security analysis labs.</p>
 </div>
 
 <br/>
